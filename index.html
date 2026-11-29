@@ -266,12 +266,12 @@
   <p>每天 2–3 个真实场景 · 跨行业 · 跨职业 · 点击展开详细操作</p>
   <div class="stats">
     <span class="stat-btn-wrap">
-      <span class="stat-btn" id="days-stat-btn">📅 累计 <strong id="days-count">150</strong> 天 <span class="arrow-down">▾</span></span>
+      <span class="stat-btn" id="days-stat-btn">📅 累计 <strong id="days-count">151</strong> 天 <span class="arrow-down">▾</span></span>
       <div class="dropdown" id="days-dropdown"></div>
     </span>
-    <span>📋 累计 <strong>326</strong> 个案例</span>
+    <span>📋 累计 <strong>328</strong> 个案例</span>
     <span class="stat-btn-wrap">
-      <span class="stat-btn" id="industry-stat-btn">🏭 覆盖 <strong id="industry-count">235</strong> 个行业</span>
+      <span class="stat-btn" id="industry-stat-btn">🏭 覆盖 <strong id="industry-count">237</strong> 个行业</span>
       <div class="dropdown" id="industry-dropdown"></div>
     </span>
   </div>
@@ -14852,6 +14852,84 @@
   </div>
 </div>
 <!-- END Day 150 -->
+
+<!-- 📅 2026-11-29 (Day 151) -->
+<div class="day-section" id="day-151">
+  <div class="day-header">
+    <div class="dot"></div>
+    <h2>Day 151</h2>
+    <span class="date-badge">2026.11.29</span>
+  </div>
+  <div class="cases-row">
+    <div class="case-card" onclick="this.classList.toggle('active')">
+      <div class="case-card-inner">
+        <div class="emoji">🚨</div>
+        <div class="case-title">「爷爷按一下，我手机就响」— 孙辈用 Mac mini 搭出一套不出网、不收月费的居家安防</div>
+        <div class="case-subtitle">89 岁老人独自在家，夜里起夜怕摔、有事喊不到人，市面设备要月费还看不清小字→Home Assistant 全本地跑，床头楼梯口各一个按钮，配一块大字看板</div>
+        <div class="tags">
+          <span class="tag industry">居家养老安全改造</span>
+          <span class="tag role">给独居爷爷搭安防的孙辈</span>
+          <span class="tag">全本地运行</span>
+        </div>
+        <div class="case-section">
+          <h4>💡 痛点</h4>
+          <p>89 岁的爷爷一个人住，最怕的是夜里。起夜摸黑下床，摔一跤没人知道；真有事想喊人，隔着房间喊不出、打电话又手忙脚乱找不对键。买过市面上的看护设备，问题一个接一个：要收月费，要连外网，界面字小得老人根本看不清，用两天就搁在抽屉里了。他要的其实很简单——按一下，家里人就能知道。</p>
+        </div>
+        <div class="case-section">
+          <h4>🛠️ 解决方案</h4>
+          <p>他在一台闲置的 Mac mini 上装好 Home Assistant，接上 Zigbee 接收器，把楼梯口和床头的无线按钮配对进来，先把「按一下，我手机收到」这条最基本的链路跑通。然后用 Hermes 照爷爷的作息写规则：夜里卫生间自动微亮、门开着超时提醒、按钮长按当紧急呼叫。最后加一块大字看板，只显示日期、天气和有没有人按过按钮。整套东西都在本地跑，不连外网、没有月费。</p>
+        </div>
+        <div class="case-detail">
+          <div class="case-detail-inner">
+            <h3>📋 详细操作步骤</h3>
+            <p><strong>Step 1：先把「按一下我能收到」跑通</strong><br><code>在这台 Mac mini 上把 Home Assistant 装好，接上 Zigbee 接收器，先在楼梯口和床头各配一个无线按钮，跑通「按一下，我手机能收到」</code></p>
+            <p><strong>Step 2：照老人的作息写规则</strong><br><code>照爷爷的作息做几条规则：夜里 22 点到早上 6 点卫生间灯自动微亮、门口开门超过 5 分钟没关就提醒我、按钮长按 3 秒当紧急呼叫</code></p>
+            <p><strong>Step 3：做一块给老人看的大字看板</strong><br><code>再做一个给老人用的大字看板：只显示今天几号、天气、有没有人按过按钮，字要大到不用戴眼镜；整套本地跑，不连外网、不收月费</code></p>
+            <div class="case-section">
+              <h4>🎯 效果</h4>
+              <p>紧急按钮、语音提醒、大字看板一次配齐，老人不用学手机，家人随时知道情况，全本地运行，一年下来零月费，也就不用担心哪天服务商停服、设备变砖。（来源：Hermes 官方 User Stories 收录，X @AlexanderMann，2026-10-05）</p>
+            </div>
+          </div>
+        </div>
+        <div class="click-hint"><span class="arrow">▼</span> 点击展开详细步骤</div>
+      </div>
+    </div>
+    <div class="case-card" onclick="this.classList.toggle('active')">
+      <div class="case-card-inner">
+        <div class="emoji">🔭</div>
+        <div class="case-title">「今晚拍什么，下午四点一条消息就定了」— 业余天文爱好者让 Hermes 替他算天</div>
+        <div class="case-subtitle">能出摊就那两三个小时，云量、月相、升落时间要翻好几个网站，算完天快亮了→Hermes 每天下午四点算一遍，推一条「今晚能不能出摊、先拍哪个」</div>
+        <div class="tags">
+          <span class="tag industry">业余天文观测</span>
+          <span class="tag role">业余天文爱好者</span>
+          <span class="tag">定时推送</span>
+        </div>
+        <div class="case-section">
+          <h4>💡 痛点</h4>
+          <p>业余拍星的人，出摊时间全看天。一周里天气合适的可能就一两个晚上，能真正架起设备的又只有下班后那两三个小时。麻烦在于做决定要查的东西太散：本地云量、透明度、今晚月相、目标天体几点升起几点中天几点落下，几个网站翻下来半小时没了，等凑出结论往往已经过了最佳时间，或者干脆白跑一趟——车开到郊外，云把天堵死。</p>
+        </div>
+        <div class="case-section">
+          <h4>🛠️ 解决方案</h4>
+          <p>他把观测点坐标和一份「这台设备能拍什么」的目标清单交给 Hermes，让它在每天下午四点查一遍当晚的云量、透明度和月相，筛出条件够得着的目标，再算出各自升起、中天、落下的时间，最后整理成一条短消息推到手机上：今晚能不能出摊、先去拍哪个、几点到几点最合适。全阴天就直接一句「今晚不用出门」，省掉一次白跑。</p>
+        </div>
+        <div class="case-detail">
+          <div class="case-detail-inner">
+            <h3>📋 详细操作步骤</h3>
+            <p><strong>Step 1：把观测点和目标清单交进去</strong><br><code>把观测点的坐标存进来，再把我这台设备能拍的目标列成清单——星团、星系、行星各几个，标注各自最佳季节</code></p>
+            <p><strong>Step 2：每天下午四点算一遍</strong><br><code>每天下午 4 点自动查一遍今晚的云量、透明度和月相，筛出条件够的目标，算出各自的升起、中天和落下时间</code></p>
+            <p><strong>Step 3：压成一条能照着干的消息</strong><br><code>整理成一条短消息：今晚能不能出摊、先去拍哪个、几点到几点最合适；全阴天就直接说「今晚不用出门」</code></p>
+            <div class="case-section">
+              <h4>🎯 效果</h4>
+              <p>从「翻网站算半天还白跑」变成下午一条消息定今晚拍什么，到点架设备就行，不用再在几个网页之间来回核对，也不会因为算错月相拍出一张灰片子。（来源：Hermes 官方 User Stories 收录，Reddit u/Bob_Lobsta，2026-10-19）</p>
+            </div>
+          </div>
+        </div>
+        <div class="click-hint"><span class="arrow">▼</span> 点击展开详细步骤</div>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- END Day 151 -->
 <!-- DAILY_CASES_END -->
 </main>
 <footer>
