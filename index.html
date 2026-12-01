@@ -266,12 +266,12 @@
   <p>每天 2–3 个真实场景 · 跨行业 · 跨职业 · 点击展开详细操作</p>
   <div class="stats">
     <span class="stat-btn-wrap">
-      <span class="stat-btn" id="days-stat-btn">📅 累计 <strong id="days-count">152</strong> 天 <span class="arrow-down">▾</span></span>
+      <span class="stat-btn" id="days-stat-btn">📅 累计 <strong id="days-count">153</strong> 天 <span class="arrow-down">▾</span></span>
       <div class="dropdown" id="days-dropdown"></div>
     </span>
-    <span>📋 累计 <strong>330</strong> 个案例</span>
+    <span>📋 累计 <strong>332</strong> 个案例</span>
     <span class="stat-btn-wrap">
-      <span class="stat-btn" id="industry-stat-btn">🏭 覆盖 <strong id="industry-count">239</strong> 个行业</span>
+      <span class="stat-btn" id="industry-stat-btn">🏭 覆盖 <strong id="industry-count">241</strong> 个行业</span>
       <div class="dropdown" id="industry-dropdown"></div>
     </span>
   </div>
@@ -15010,6 +15010,87 @@
   </div>
 </div>
 <!-- END Day 152 -->
+
+<!-- 📅 2026-12-01 (Day 153) -->
+<div class="day-section" id="day-153">
+  <div class="day-header">
+    <div class="dot"></div>
+    <h2>Day 153</h2>
+    <span class="date-badge">2026.12.01</span>
+  </div>
+  <div class="cases-row">
+    <div class="case-card" onclick="this.classList.toggle('active')">
+      <div class="case-card-inner">
+        <div class="emoji">🍺</div>
+        <div class="case-title">「酒标对不上批次」— 精酿厂厂长用一张批次档案管住发酵温度和补货单</div>
+        <div class="case-subtitle">糖化记录写在纸上、发酵温度靠巡罐抄表，酒标参数和实际批次老对不上，旺季补货微信还容易串单→Hermes 按批次建档＋温度越界告警＋补货单按库存和灌装日期排</div>
+        <div class="tags">
+          <span class="tag industry">精酿啤酒</span>
+          <span class="tag role">小厂厂长</span>
+          <span class="tag">文档识别</span>
+          <span class="tag">定时任务</span>
+          <span class="tag">消息推送</span>
+        </div>
+        <div class="case-section">
+          <h4>💡 痛点</h4>
+          <p>一间城边的小型精酿厂，八个发酵罐、十几款酒轮着做，全厂真正盯工艺的就厂长一个人。糖化那一段还停在纸上：投料多少、糖化温度停了几分钟、洗糟水多少，写完往桌上一放，过两天就找不着了。发酵更麻烦——八个罐的温度只能靠人一趟趟过去看表、抄在本子上，白天忙起来就漏一趟，夜里更没人守，等第二天发现温度早跑出去了，这一罐的风味也就压不回来。到了灌装贴标，酒标上的原麦汁浓度和酒精度是设计配方时的数字，和这一批实际发酵到底出了多少度，常常对不上，被熟客问起只能含糊过去。旺季还有一笔乱账：酒吧老板的补货微信一条接一条，谁要哪款、几桶、哪天送，全在聊天记录里，忙起来就漏单或者送错款式。</p>
+        </div>
+        <div class="case-section">
+          <h4>🛠️ 解决方案</h4>
+          <p>厂长把糖化记录纸和罐上温度表拍照交给 Hermes，让它按批次号建电子档案：酒款、投料、原麦汁浓度、发酵天数、当前温度逐项落位，缺哪一项直接列出来问厂长补，不再有说不清的批次。之后每天早晚定时查一次各罐温度，一旦偏离设定值超过一度，就把这条消息推到厂长微信上，并附上同批次上一次的正常曲线做对照——是探头虚接还是真的升温异常，一眼能分辨。补货那头，把酒吧客户的微信汇总成一张单：谁要哪款、几桶、什么时候送，按库存和灌装日期排好，临期桶排在前面先出。酒标信息也从批次数据里直接取，不再靠配方表估。</p>
+        </div>
+        <div class="case-detail">
+          <div class="case-detail-inner">
+            <h3>📋 详细操作步骤</h3>
+            <p><strong>Step 1：糖化记录和温度表读进来，按批次建档</strong><br><code>把这批糖化记录和发酵罐温度表读进来，按批次号建档——酒款、投料、原麦汁浓度、发酵天数、当前温度，缺哪项列出来问我</code></p>
+            <p><strong>Step 2：每天早晚查温度，越界就推消息并给对比曲线</strong><br><code>每天早晚各查一次发酵温度，偏离设定值超过 1 度就推我微信，并附上同批次上次的正常曲线做对比</code></p>
+            <p><strong>Step 3：补货微信汇总成单，临期桶先出</strong><br><code>把酒吧客户的补货微信汇总成一张单——谁要哪款、几桶、什么时候送；按库存和灌装日期排好，临期桶先出</code></p>
+            <div class="case-section">
+              <h4>🎯 效果</h4>
+              <p>批次数据一处可查，酒标参数从批次里取，不再出现标签和酒对不上的尴尬；温度异常当天就知道，不必等第二天开罐闻味才发现；补货单从聊天记录里抽出来排好，旺季不再漏单、送错款。厂长省下的时间回到配方和接待酒吧客户上。（未附外部来源：本例依据 Hermes 的文档识别、定时任务与消息推送能力构建的场景示例）</p>
+            </div>
+          </div>
+        </div>
+        <div class="click-hint"><span class="arrow">▼</span> 点击展开详细步骤</div>
+      </div>
+    </div>
+    <div class="case-card" onclick="this.classList.toggle('active')">
+      <div class="case-card-inner">
+        <div class="emoji">📑</div>
+        <div class="case-title">「失权期限不再靠人脑记」— 商标代理案件管理员让 Hermes 每天推 7 天内到期清单</div>
+        <div class="case-subtitle">公告期、异议期、答辩截止日各算各的，全靠 Excel 加手机日历，错过就是不可逆失权→Hermes 按申请号建日期看板＋每天早八点到期清单＋按客户生成进度回复草稿</div>
+        <div class="tags">
+          <span class="tag industry">知识产权代理</span>
+          <span class="tag role">案件管理员</span>
+          <span class="tag">定时任务</span>
+          <span class="tag">文档整理</span>
+        </div>
+        <div class="case-section">
+          <h4>💡 痛点</h4>
+          <p>一家商标专利代理机构的案件管理员，手上同时跟着六十多件申请。麻烦在于每件案子的时间线都不一样：申请日之后多久公告，公告后有三个月异议期，被提异议还要在指定期限内答辩，驳回了又有复审的窗口——这些日期各算各的规则，全靠一张 Excel 加手机日历提醒撑着。日历不会告诉她「这件还有五天到期」，只会到点响一下，人一忙就顺手划掉；而这类期限一旦错过，基本不可逆，客户的商标就白报了。另一头是客户问进度：电话一来，得先翻卷宗找申请号，再看走到了哪一步，最后组织语言回一段，一件案子折腾十几分钟，一天来五个电话，正事就干不成了。</p>
+        </div>
+        <div class="case-section">
+          <h4>🛠️ 解决方案</h4>
+          <p>管理员把「案件/商标」文件夹里的受理通知书和申请信息交给 Hermes，让它按申请号逐件建档案：类别、申请人、申请日、公告日逐项登记，再据此算出异议期和答辩截止日，形成一张按日期排序的看板。此后每天早上八点，Hermes 自动推一份七天内到期的清单，按紧急程度排序，已经逾期的单独标出来并附上还能走的补救路径，管理员一睁眼就知道今天必须先处理哪几件。客户来问进度时，报申请号就能调出当前阶段和下一节点，当场生成一段能直接发出去的说明，管理员过一眼确认再发，不必再翻卷宗、现编话术。</p>
+        </div>
+        <div class="case-detail">
+          <div class="case-detail-inner">
+            <h3>📋 详细操作步骤</h3>
+            <p><strong>Step 1：读受理通知书，按申请号建档案并算期限</strong><br><code>把“案件/商标”里的受理通知书和申请信息读一遍，按申请号建档案——类别、申请人、申请日、公告日，算出异议期和答辩截止日</code></p>
+            <p><strong>Step 2：每天早八点推 7 天内到期清单</strong><br><code>每天早上 8 点给我一份 7 天内到期的清单，按紧急程度排序，已经逾期的标红并附上补救路径</code></p>
+            <p><strong>Step 3：客户问进度，按申请号生成回复草稿</strong><br><code>客户来问进度时，按申请号调出当前阶段和下一节点，生成一段能直接回的说明，我确认后再发</code></p>
+            <div class="case-section">
+              <h4>🎯 效果</h4>
+              <p>期限不再靠人脑和手机日历兜着，每天有一份按紧急度排好的清单落地，逾期项提前暴露而不是事后发现；客户问进度当场能答，不用再翻卷宗现编。管理员从「记日期、找卷宗」里脱身，把时间放回真正需要判断的答辩和复审上。（未附外部来源：本例依据 Hermes 的文档整理、定时任务与消息推送能力构建的场景示例）</p>
+            </div>
+          </div>
+        </div>
+        <div class="click-hint"><span class="arrow">▼</span> 点击展开详细步骤</div>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- END Day 153 -->
 <!-- DAILY_CASES_END -->
 </main>
 <footer>
