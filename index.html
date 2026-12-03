@@ -266,12 +266,12 @@
   <p>每天 2–3 个真实场景 · 跨行业 · 跨职业 · 点击展开详细操作</p>
   <div class="stats">
     <span class="stat-btn-wrap">
-      <span class="stat-btn" id="days-stat-btn">📅 累计 <strong id="days-count">154</strong> 天 <span class="arrow-down">▾</span></span>
+      <span class="stat-btn" id="days-stat-btn">📅 累计 <strong id="days-count">155</strong> 天 <span class="arrow-down">▾</span></span>
       <div class="dropdown" id="days-dropdown"></div>
     </span>
-    <span>📋 累计 <strong>334</strong> 个案例</span>
+    <span>📋 累计 <strong>336</strong> 个案例</span>
     <span class="stat-btn-wrap">
-      <span class="stat-btn" id="industry-stat-btn">🏭 覆盖 <strong id="industry-count">243</strong> 个行业</span>
+      <span class="stat-btn" id="industry-stat-btn">🏭 覆盖 <strong id="industry-count">245</strong> 个行业</span>
       <div class="dropdown" id="industry-dropdown"></div>
     </span>
   </div>
@@ -15173,6 +15173,88 @@
   </div>
 </div>
 <!-- END Day 154 -->
+
+<!-- 📅 2026-12-03 (Day 155) -->
+<div class="day-section" id="day-155">
+  <div class="day-header">
+    <div class="dot"></div>
+    <h2>Day 155</h2>
+    <span class="date-badge">2026.12.03</span>
+  </div>
+  <div class="cases-row">
+    <div class="case-card" onclick="this.classList.toggle('active')">
+      <div class="case-card-inner">
+        <div class="emoji">⚙️</div>
+        <div class="case-title">「拍照回来就能出图」— 非标件作坊老板让 Hermes 按照片和口述尺寸出参数化图纸</div>
+        <div class="case-subtitle">客户只给实物和几张照片，图纸要一笔笔描、改一版就重画一遍→Hermes 读照片认出零件和配合面，口述关键尺寸建成可改参数的三维模型与二维图</div>
+        <div class="tags">
+          <span class="tag industry">机加工与小作坊制造</span>
+          <span class="tag role">作坊老板</span>
+          <span class="tag">视觉识图</span>
+          <span class="tag">图纸生成</span>
+          <span class="tag">技能固化</span>
+        </div>
+        <div class="case-section">
+          <h4>💡 痛点</h4>
+          <p>接非标件的机加工、钣金小作坊，接单方式往往很原始：客户拿着一个旧件或者几张手机拍的照片过来，说「就照这个做，装在这个位置上」。图纸没有，得自己一笔笔画；关键尺寸是在车间里拿卡尺量的，量完随手记在纸上、写在白板角落，或者干脆记在脑子里。麻烦的是这套东西改一次就废一次——客户说孔距改两毫米、板厚换一种料，原来那张图基本等于重画，尺寸链要重新对一遍，前面画的都白费。老板自己既接单又上手干活，白天在机床上，晚上才有空补图纸，报价单和开工时间就一路往后拖。客户等得不耐烦去找别家，损失的订单往往不是因为做不出来，而是因为图纸出得太慢。</p>
+        </div>
+        <div class="case-section">
+          <h4>🛠️ 解决方案</h4>
+          <p>他把照片和尺寸这两件事拆开交给 Hermes：先把工件照片读一遍，让它认出这是什么零件、大概什么形状、哪几个面是要配合的，并且主动列出「缺哪个视角、哪个尺寸你没量」——相当于先替他把看图这步做完。然后他把量好的关键尺寸口述进去，由 Hermes 在 FreeCAD 里建参数化模型并出二维图纸，孔径、孔距、板厚这些全部做成可改的参数，而不是写死在几何里。这样一来改尺寸就变成改一个数字，模型和图纸跟着重算，不用重画。跑顺之后他把整套流程存成技能：下次拍照、报尺寸，直接出图和 STEP 文件，导出 PDF 先自己看一眼，再发客户。</p>
+        </div>
+        <div class="case-detail">
+          <div class="case-detail-inner">
+            <h3>📋 详细操作步骤</h3>
+            <p><strong>Step 1：读照片，先让它把「缺什么」问出来</strong><br><code>把这几张工件照片读一遍，认出是什么零件、大概形状和要配合的面，缺哪个视角的尺寸你列出来问我</code></p>
+            <p><strong>Step 2：口述尺寸，建成参数化模型和二维图</strong><br><code>按我口述的关键尺寸在 FreeCAD 里建参数化模型并出二维图纸——孔径、孔距、板厚都做成能改的参数，别写死</code></p>
+            <p><strong>Step 3：存成技能，下次拍照报尺寸直接出图</strong><br><code>把这套流程存成技能：下次我拍照报尺寸你就直接出图，导出 STEP 和 PDF，先给我看一眼再发客户</code></p>
+            <div class="case-section">
+              <h4>🎯 效果</h4>
+              <p>从「拍照回来手绘一遍、改一版重画一遍」变成口述尺寸当场出图纸和模型；客户改尺寸只改参数，图纸和模型自动重算；报价和开工时间都提前，晚上不必再补图。同一套流程还能反复用，接同类件时几乎是从零开始变成从模板开始。（来源：X @Gsabin86 分享的 FreeCAD + Hermes 照片转参数化图纸工作流，官方 User Stories 收录）</p>
+            </div>
+          </div>
+        </div>
+        <div class="click-hint"><span class="arrow">▼</span> 点击展开详细步骤</div>
+      </div>
+    </div>
+    <div class="case-card" onclick="this.classList.toggle('active')">
+      <div class="case-card-inner">
+        <div class="emoji">🧩</div>
+        <div class="case-title">「学校、家教、家里终于对得上」— 家长让 Hermes 把三方信息归到一个知识库出周报</div>
+        <div class="case-subtitle">学校计划、家教内容、家里作业各说各话，孩子卡在哪没人看得出规律→三方信息汇到一处，课后观察随手记，每周一页简报对齐学校进度</div>
+        <div class="tags">
+          <span class="tag industry">特殊教育支持</span>
+          <span class="tag role">家长</span>
+          <span class="tag">知识库</span>
+          <span class="tag">观察记录</span>
+          <span class="tag">周期简报</span>
+        </div>
+        <div class="case-section">
+          <h4>💡 痛点</h4>
+          <p>有学习障碍的孩子，通常是学校、家教、家里三套安排同时在跑。学校的教学计划是一份文件，家教每次课讲到哪里、孩子哪一步卡住，只在家教和家长的微信里说过一遍；家里写作业是什么状态、几点开始、哪类题要陪多久，全在家长自己脑子里。三方各说各话，家长就成了中间那个传话的人：把学校的要求转给家教，把家教的说法转回学校，再把家里看到的情况分别讲给两边听。可传话本身就会丢信息，而且没人站在全局看——孩子到底是在读题、计算还是书写上反复出错？是上午状态好还是晚上？这些规律需要把多次记录摆在一起才能看出来，靠零散回忆根本看不出来，辅导计划只能凭感觉调，一周过去还是原地打转。</p>
+        </div>
+        <div class="case-section">
+          <h4>🛠️ 解决方案</h4>
+          <p>她先让 Hermes 把三方信息收到同一个知识库里：学校的教学计划和沟通记录、家教每次课的内容、家里作业完成情况，按科目和时间排好，先把「我问一句，你能说清这周三方各做了什么」这件事跑通。这一步打通之后，记录就变得很轻——每次家教课回来口述几句观察，Hermes 记进对应日期，并主动和前几周对比，把「哪类题反复卡、什么时间段状态最好」标出来。最后是输出：每周一页同步简报，写清这周孩子在哪儿进步、下周家教该补什么、家里要配合做什么、学校那边需要提哪些问题。一页纸同时给三方看，谁都不用再靠转述。</p>
+        </div>
+        <div class="case-detail">
+          <div class="case-detail-inner">
+            <h3>📋 详细操作步骤</h3>
+            <p><strong>Step 1：三方信息归到一个知识库，按科目和时间排好</strong><br><code>把学校的教学计划和沟通记录、家教每次课的内容、家里作业完成情况都归到一个知识库里，按科目和时间排好，先跑通"我问一句，你能说清这周三方各做了什么"</code></p>
+            <p><strong>Step 2：课后口述观察，自动和前几周对比找规律</strong><br><code>每次家教课回来我口述几句观察，你记进对应日期，并和前几周对比——哪类题反复卡、什么时间段状态最好，标出来给我看</code></p>
+            <p><strong>Step 3：每周一页同步简报，三方各知道自己该做什么</strong><br><code>每周给我一页同步简报：这周孩子在哪进步、下周家教该补什么、家里要配合做什么，学校那边需要提的问题也列出来</code></p>
+            <div class="case-section">
+              <h4>🎯 效果</h4>
+              <p>三方信息第一次对得上，家长不用再当传声筒；零散的课后观察攒成能看出趋势的记录，卡点从「感觉他这块不行」变成看得见的具体规律；辅导计划跟着记录调整，而不是三方各做各的；每周一页简报让家教、学校、家里都清楚下一步各自负责什么。（来源：Reddit r/hermesagent 用户分享的学习支持用法，官方 User Stories 收录）</p>
+            </div>
+          </div>
+        </div>
+        <div class="click-hint"><span class="arrow">▼</span> 点击展开详细步骤</div>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- END Day 155 -->
 <!-- DAILY_CASES_END -->
 </main>
 <footer>
