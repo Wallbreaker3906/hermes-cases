@@ -266,12 +266,12 @@
   <p>每天 2–3 个真实场景 · 跨行业 · 跨职业 · 点击展开详细操作</p>
   <div class="stats">
     <span class="stat-btn-wrap">
-      <span class="stat-btn" id="days-stat-btn">📅 累计 <strong id="days-count">157</strong> 天 <span class="arrow-down">▾</span></span>
+      <span class="stat-btn" id="days-stat-btn">📅 累计 <strong id="days-count">158</strong> 天 <span class="arrow-down">▾</span></span>
       <div class="dropdown" id="days-dropdown"></div>
     </span>
-    <span>📋 累计 <strong>340</strong> 个案例</span>
+    <span>📋 累计 <strong>342</strong> 个案例</span>
     <span class="stat-btn-wrap">
-      <span class="stat-btn" id="industry-stat-btn">🏭 覆盖 <strong id="industry-count">249</strong> 个行业</span>
+      <span class="stat-btn" id="industry-stat-btn">🏭 覆盖 <strong id="industry-count">251</strong> 个行业</span>
       <div class="dropdown" id="industry-dropdown"></div>
     </span>
   </div>
@@ -15419,6 +15419,88 @@
   </div>
 </div>
 <!-- END Day 157 -->
+
+<!-- 📅 2026-12-06 (Day 158) -->
+<div class="day-section" id="day-158">
+  <div class="day-header">
+    <div class="dot"></div>
+    <h2>Day 158</h2>
+    <span class="date-badge">2026.12.06</span>
+  </div>
+  <div class="cases-row">
+    <div class="case-card" onclick="this.classList.toggle('active')">
+      <div class="case-card-inner">
+        <div class="emoji">⛓️</div>
+        <div class="case-title">「只在状态切换时响一次」— 个人节点运营者让 Hermes 盯着几条链的验证节点，掉块才告警</div>
+        <div class="case-subtitle">掉线、出块异常只能事后翻日志，几个监控面板轮着看，要紧的那次状态变化反被日常告警淹没→定时探活各链节点端点，只在由好变坏或恢复时推 Telegram，附节点名与区块高度差</div>
+        <div class="tags">
+          <span class="tag industry">区块链节点运维</span>
+          <span class="tag role">个人节点运营者</span>
+          <span class="tag">状态监控</span>
+          <span class="tag">告警降噪</span>
+          <span class="tag">定时任务</span>
+        </div>
+        <div class="case-section">
+          <h4>💡 痛点</h4>
+          <p>自托管验证节点这件事，真正累人的不是把节点跑起来，而是跑起来之后那日复一日的「看着它」。一个人手上几条链、每条链一个或多个节点，各自有自己的仪表盘、自己的指标口径：这条看区块高度有没有跟上，那条看签名率掉没掉，还有的只能看进程在不在、端口通不通。于是每天的例行公事变成开一堆标签页轮着刷，刷的时候多半什么也没发生，人就开始麻木——眼睛看着十个绿色数字，心里什么都没记住。等真出事了，往往不是当场发现，而是几小时后想转账或者查收益时才发现高度停在那儿没动，再去翻日志、翻聊天记录，试图拼出「它到底从几点开始出问题」。更麻烦的是，这类个人节点没有值班表，没有同事帮你接手，人一睡觉就是八小时盲区。市面上现成的告警服务要么按节点收费、要么把每条链的细节抹成统一的「UP/DOWN」，等到手机响了还得自己回去查是哪条链、差了多少块。</p>
+        </div>
+        <div class="case-section">
+          <h4>🛠️ 解决方案</h4>
+          <p>他做的选择是把「监控」这件事从眼睛转移到一次定时任务上，而且刻意把噪音压到最低。第一步是把几条链的节点端点接进来，先跑通最基本的问答：问一句，就能报出每条链现在是正常出块、掉块还是失联。这一步看起来简单，实际是把那些口径不同的仪表盘统一成一套自己看得懂的话。第二步是设定探活节奏和告警规则——每隔几分钟查一次，但关键不在频率，在「只在状态发生切换时才推送」：好变坏要报，坏恢复也要报，而同一个坏状态哪怕持续三小时也只响一次。间歇性的抖动先记录下来但不叫人，避免被一次网络重连半夜吵醒。第三步是让告警自带上下文，还得能沉淀：每次响的时候直接说清是哪条链、哪个节点、最近一次正常是什么时候、当前高度差多少块；处理完把这次的处置方式记一笔，下次同类问题先给上次走过的路径，而不是从零开始猜。</p>
+        </div>
+        <div class="case-detail">
+          <div class="case-detail-inner">
+            <h3>📋 详细操作步骤</h3>
+            <p><strong>Step 1：把自托管节点端点接进来，先跑通「一问即报」</strong><br><code>把我自托管的这几个验证节点端点接进来，先跑通一件事：我问一句，你就能报出每条链现在是在线出块、掉块还是失联，别给我一串原始指标</code></p>
+            <p><strong>Step 2：设成定时探活，只在状态切换时推送，抖动只记录</strong><br><code>设成每几分钟探活一次，只在状态由好变坏或由坏恢复时推我 Telegram；同一个状态别重复报，间歇抖动先记下来别急着叫</code></p>
+            <p><strong>Step 3：告警带上下文，处置结果回写备查</strong><br><code>每次告警附上节点名、最近一次正常时间、当前区块高度和差值；我处理完告诉你原因，你记一笔，下次同类问题先给我上次的处置路径</code></p>
+            <div class="case-section">
+              <h4>🎯 效果</h4>
+              <p>效果不是「监控更全了」，而是「该响的时候一定响，不该响的时候彻底安静」。以前是十几个绿色数字铺满屏幕、人反而看不出异常；现在手机一天可能只响一次，但那一次就是真事，而且打开就知道是哪条链、差多少块、上一次正常是几点，不用再回头翻日志拼时间线。对一个人维护节点的场景来说，这种降噪比增加指标有用得多——它把注意力从「持续观察」换成了「按事件响应」，睡觉的那八小时也不再是纯盲区，醒来第一件事是看有没有告警，而不是凭感觉去刷面板。（来源：Discord 社区分享，经 Hermes 官方 User Stories 收录）</p>
+            </div>
+          </div>
+        </div>
+        <div class="click-hint"><span class="arrow">▼</span> 点击展开详细步骤</div>
+      </div>
+    </div>
+    <div class="case-card" onclick="this.classList.toggle('active')">
+      <div class="case-card-inner">
+        <div class="emoji">🥘</div>
+        <div class="case-title">「菜单和采购单一次出齐」— 家庭主厨让 Hermes 管一周晚饭，按三口人折算克数填进超市自提车</div>
+        <div class="case-subtitle">食谱散在收藏夹、截图和旧菜谱本里，每周想菜单、折份量、逐样下单要一两个小时→菜谱进 Mealie 统一叫法，按三人份排一周并折算用料，去重后填购物车</div>
+        <div class="tags">
+          <span class="tag industry">家庭膳食规划</span>
+          <span class="tag role">家庭主厨</span>
+          <span class="tag">食谱管理</span>
+          <span class="tag">份量换算</span>
+          <span class="tag">采购清单</span>
+        </div>
+        <div class="case-section">
+          <h4>💡 痛点</h4>
+          <p>家里的「吃饭」这件小事，累的从来不是炒菜那半小时，而是炒之前那一长串琐碎决定。想吃什么？看冰箱里还剩什么。冰箱里那些东西能配成哪几道菜？想起来的菜谱可能在三个地方：手机收藏夹里转存的美食号推文、相册里截的图、还有一本翻烂了的旧菜谱本。找到了菜谱还得做一道别人不会做的数学题——食谱上写的是四人份，家里三口人吃、孩子饭量又只有大人的一半，那这颗洋葱该切多少、肉该称几两？心里估一估，做出来不是剩一半就是不够吃。最后一步最磨人：把一周的菜谱摊开，一样一样列进购物清单，鸡蛋在周二和周五都要用，得自己加总；酱油家里还有半瓶，得先翻柜子确认才敢删。整套流程坐下来一两个小时，累得还没开火就已经不想做了，于是又滑回「今天点外卖吧」。</p>
+        </div>
+        <div class="case-section">
+          <h4>🛠️ 解决方案</h4>
+          <p>他把这件事拆成了三段互不干扰的活，交给机器做中间那段最费脑的换算和汇总。第一段是「把菜谱变成可计算的资产」：所有散落的菜谱——照片、截图、链接都行——统一整理进一个开源自建的食谱库 Mealie，关键动作是统一食材叫法，「番茄」「西红柿」「小番茄」在库里得是同一个词或者明确的变体，重复的菜谱合并掉，拿不准的列出来问人。这一步不做，后面所有换算都会因为叫法不一致而漏项。第二段是排菜单并折算份量：明确三个人吃、每天不重样、荤素搭配，让 Hermes 照食谱库排出七天晚饭，并把每道菜的食材按三人份换算成具体克数——不是「适量」「少许」，是能直接照着买的数字。第三段是采购闭环：把一周用料汇总、同类合并去重，再对照家里已有的存量，然后填进超市的自提购物车；下单前先回一张清单给人核对，遇到买不到的自动提等价替代。</p>
+        </div>
+        <div class="case-detail">
+          <div class="case-detail-inner">
+            <h3>📋 详细操作步骤</h3>
+            <p><strong>Step 1：菜谱归拢进 Mealie，统一食材叫法</strong><br><code>把我攒的这些菜谱（照片、截图、链接都行）整理进 Mealie，统一食材叫法，重复的合并掉，拿不准的列出来问我</code></p>
+            <p><strong>Step 2：按三人份排一周晚饭，换算成具体克数</strong><br><code>照这份食谱库排一周晚饭：三个人吃、每天不重样、荤素搭配，每道菜的食材按三人份换算好并写清克数，别写适量</code></p>
+            <p><strong>Step 3：用料汇总去重填购物车，下单前给人核对</strong><br><code>把一周用料汇总去重，扣掉家里现有的，填进超市的自提购物车；下单前先给我一张清单核对，有买不到的换等价替代告诉我</code></p>
+            <div class="case-section">
+              <h4>🎯 效果</h4>
+              <p>最直接的变化是「决定晚饭」从一两个小时的拉锯变成看一眼清单。菜单、份量、采购三件事一次出齐，家里人照单验收，不用再对着食谱手算份量、也不必逐个商品去搜再判断该买几份。真正省下来的是那种看不见的消耗——反复在多个 App 之间跳转、反复估算又反复怀疑自己估错了。而且因为用料是汇总过的，鸡蛋、洋葱这类跨天重复出现的食材不会买重，临期浪费也跟着少了。（来源：Reddit r/hermesagent 用户 u/rgreen192，2026-10-09，Mealie + Kroger 自提购物车）</p>
+            </div>
+          </div>
+        </div>
+        <div class="click-hint"><span class="arrow">▼</span> 点击展开详细步骤</div>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- END Day 158 -->
 <!-- DAILY_CASES_END -->
 </main>
 <footer>
