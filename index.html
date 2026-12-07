@@ -266,12 +266,12 @@
   <p>每天 2–3 个真实场景 · 跨行业 · 跨职业 · 点击展开详细操作</p>
   <div class="stats">
     <span class="stat-btn-wrap">
-      <span class="stat-btn" id="days-stat-btn">📅 累计 <strong id="days-count">158</strong> 天 <span class="arrow-down">▾</span></span>
+      <span class="stat-btn" id="days-stat-btn">📅 累计 <strong id="days-count">159</strong> 天 <span class="arrow-down">▾</span></span>
       <div class="dropdown" id="days-dropdown"></div>
     </span>
-    <span>📋 累计 <strong>342</strong> 个案例</span>
+    <span>📋 累计 <strong>344</strong> 个案例</span>
     <span class="stat-btn-wrap">
-      <span class="stat-btn" id="industry-stat-btn">🏭 覆盖 <strong id="industry-count">251</strong> 个行业</span>
+      <span class="stat-btn" id="industry-stat-btn">🏭 覆盖 <strong id="industry-count">253</strong> 个行业</span>
       <div class="dropdown" id="industry-dropdown"></div>
     </span>
   </div>
@@ -15501,6 +15501,94 @@
   </div>
 </div>
 <!-- END Day 158 -->
+
+<!-- 📅 2026-12-07 (Day 159) -->
+<div class="day-section" id="day-159">
+  <div class="day-header">
+    <div class="dot"></div>
+    <h2>Day 159</h2>
+    <span class="date-badge">2026.12.07</span>
+  </div>
+  <div class="cases-row">
+    <div class="case-card" onclick="this.classList.toggle('active')">
+      <div class="case-card-inner">
+        <div class="emoji">🧳</div>
+        <div class="case-title">「三成不用看，五成回一个字」— 165 人旅行社唯一的 IT 让 Hermes 先诊断先拟稿，只有动权限才来问</div>
+        <div class="case-subtitle">工单、账号权限、邮箱、设备报障全排队等一个人，真出故障时反被琐事占住手→按他定下的处置口径先诊断、先起草回复与变更方案，只有动权限和动生产环境才停住等确认</div>
+        <div class="tags">
+          <span class="tag industry">旅行社运营</span>
+          <span class="tag role">单人 IT 运维</span>
+          <span class="tag">工单分诊</span>
+          <span class="tag">权限审批</span>
+          <span class="tag">每日清单</span>
+        </div>
+        <div class="case-section">
+          <h4>💡 痛点</h4>
+          <p>一百多人的公司只配一个 IT，这个岗位的真实处境不是「技术难」，而是「所有事都只有一条队列」。新人入职要开账号、离职要收权限、谁的邮箱收不到外部来信、谁的打印机又卡纸、会议室网络断了、某台电脑要重装——这些事单看都不难，但全都落在同一个人头上，而且没有优先级可言：谁先在群里喊，谁就先被处理。结果是最该被保护的那部分时间被切成了碎片，真正需要连续思考的故障排查，只能等人下班以后再做。更拧巴的是，越是出事的时候，琐事越多——网络一断，十几个人同时来问，他一边要定位原因，一边还要挨个解释「不是你那台电脑的问题」。</p>
+          <p>他也想过把一部分交出去，但不敢：账号权限和生产环境是这个岗位上唯二不能出错的东西，一次误操作可能就是把离职员工的邮箱权限留了半个月，或者把生产库的配置改错。于是所有事都只能自己扛，忙的时候连回一句「收到了」的力气都没有，同事觉得他态度差，他觉得自己在救火。</p>
+        </div>
+        <div class="case-section">
+          <h4>🛠️ 解决方案</h4>
+          <p>他的做法不是「让 AI 接管 IT」，而是先把自己脑子里那套处置口径写下来，再让 Hermes 按这套口径做前置工作。第一步是把日常管的几摊事接进来——工单、账号权限、邮箱、设备与网络报障——并且逐类说清界限：哪些是查一下就能答的、哪些是可以直接动手做完的、哪些必须回来问他一句。这一步是整个方案的地基，口径不清楚，自动化就只会变成新的风险源。</p>
+          <p>第二步是改变工单的流转方式：新工单进来先诊断，回复草稿和处置方案一起送到他面前。能自己收尾的直接做完（比如重发一封被拦的邮件、重置一个已经验证过身份的密码），要动权限或者动生产环境的，一律停在那句话上等他确认——不是等他重新想一遍，而是等他说「可以」。第三步是每天早上给一张清单：哪些已经处理完、哪些只等他一个字、哪些得转给外部供应商，按紧急程度排好。他不再需要靠翻聊天记录回忆昨天做到哪了。</p>
+        </div>
+        <div class="case-detail">
+          <div class="case-detail-inner">
+            <h3>📋 详细操作步骤</h3>
+            <p><strong>Step 1：接入四类日常事务，先把处置口径讲清楚</strong><br><code>把我日常管的这几摊接进来——工单、账号权限、邮箱、设备和网络报障；每类先记清我的处理口径：哪些能直接做、哪些必须问我</code></p>
+            <p><strong>Step 2：新工单先诊断先拟稿，动权限和生产环境一律停住</strong><br><code>以后新工单进来你先诊断，把回复草稿和处置方案一起给我；能自己收尾的直接做完，要动权限或生产环境的先停住等我一句确认</code></p>
+            <p><strong>Step 3：每天早上出一张按紧急度排好的清单</strong><br><code>每天早上给我一张清单：哪些已处理完、哪些只等我一个字、哪些得转给外部供应商，按紧急程度排好</code></p>
+            <div class="case-section">
+              <h4>🎯 效果</h4>
+              <p>约 80% 的日常活有人接手，而且是分层的：三成他完全不用看，系统按口径直接做完；五成只需回一个字——「可以」或者「不行」，因为诊断和草稿都已经备好；剩下两成才是真正需要他坐下来做的事。变化最大的是那两成终于有了完整的时间块，不再被十几条「在吗」切碎。</p>
+              <p>附带的好处是对同事的体感也变了：以前发工单像扔进黑洞，现在几分钟内就能收到一句有判断的回复——「你这是客户端缓存的问题，我已经清了，重启一下就好」或者「这个要开权限，等 IT 确认」。他不用再扮演「收到、马上看、别催」的客服角色，而是回到那个真正解决问题的人。（来源：Reddit r/hermesagent，经 Hermes 官方 User Stories 收录）</p>
+            </div>
+          </div>
+        </div>
+        <div class="click-hint"><span class="arrow">▼</span> 点击展开详细步骤</div>
+      </div>
+    </div>
+    <div class="case-card" onclick="this.classList.toggle('active')">
+      <div class="case-card-inner">
+        <div class="emoji">🛒</div>
+        <div class="case-title">「手机上就把草稿单备好」— 小众品类独立站店主让 Hermes 读客户邮件，按价目库存建 Shopify 草稿单</div>
+        <div class="case-subtitle">型号、数量、交期在邮件里来回改，手动建草稿单容易漏项错价，人在外面只能等回电脑→读信提取订单要素，按价目表和库存建草稿订单，回电脑只做核对与发送</div>
+        <div class="tags">
+          <span class="tag industry">B2B 独立站</span>
+          <span class="tag role">独立站店主</span>
+          <span class="tag">邮件解析</span>
+          <span class="tag">草稿订单</span>
+          <span class="tag">报价流程</span>
+        </div>
+        <div class="case-section">
+          <h4>💡 痛点</h4>
+          <p>B2B 独立站和面向消费者的店铺是两种生意。零售客户看中就直接下单，企业客户则是先来一封邮件，问某个型号有没有货、最小起订量多少、能不能改包装、交期能不能提前，然后来回几轮把数量、规格、收货地一项项敲定。这些信息从来不在一封信里说全，也不会整齐地排成表格——有的是正文里夹一句「顺便问下 200 件的话单价」，有的是在上一封的引用里改了数量，还有的干脆发一张采购单的截图。</p>
+          <p>店主的做法一直是：读完邮件，回到 Shopify 后台手动建一张草稿订单，逐项填型号、数量、折扣、运费，再回头核一遍有没有漏。这个动作不难，但很吃注意力，而且在手机上基本做不了——后台的规格选择器在小屏上就是一场灾难。于是每次出差、每次在仓库、每次在展会上，客户的询价就只能停在「已读」，等他有整块时间坐回电脑。报价晚一天，单子就可能被别人接走。</p>
+        </div>
+        <div class="case-section">
+          <h4>🛠️ 解决方案</h4>
+          <p>他把这段流程拆成了「读信—建单—核对」三段，前两段交给 Hermes，最后一段留给自己。第一步是把店铺邮箱接进来，让它从客户来信里读出型号、数量、交期、收货地这些订单要素，缺哪项直接列出来——不是猜一个填上，而是明明白白告诉他「这封里没写收货地，得回信问」。这一步解决了 B2B 询价最耗神的地方：判断信息是否齐全。</p>
+          <p>第二步是按他给的价目表和当前库存，在 Shopify 里建一张草稿订单，数量、折扣、运费都填好，但先不发出。草稿单是关键设计——它让自动化停在「可以改」的阶段，而不是直接生成一张会发给客户的报价。第三步是他回电脑后把草稿单和客户原邮件对一遍，确认无误再生成报价单发出。整个链路里，Hermes 负责所有机械的搬运，人只负责判断。</p>
+        </div>
+        <div class="case-detail">
+          <div class="case-detail-inner">
+            <h3>📋 详细操作步骤</h3>
+            <p><strong>Step 1：接店铺邮箱，提取订单要素并把缺项列出来</strong><br><code>把店铺邮箱接进来，从客户来信里读出型号、数量、交期、收货地，缺哪项直接列出来，我照着回信问客户</code></p>
+            <p><strong>Step 2：按价目表和库存建草稿订单，先别发</strong><br><code>按我的价目表和当前库存，在 Shopify 里建一张草稿订单——数量、折扣、运费都填好，先别发出去</code></p>
+            <p><strong>Step 3：回电脑核对原邮件，确认后才生成报价单</strong><br><code>我回电脑后把草稿单和客户原邮件对一遍，我确认了你再生成报价单发给客户</code></p>
+            <div class="case-section">
+              <h4>🎯 效果</h4>
+              <p>最直接的改变是响应速度：以前人在外面，询价要压到晚上或者第二天；现在手机上一句话，草稿单就备好了，他只需要看一眼「型号数量对不对、价目表有没有取错、运费算没算」，然后放行。报价当天出，在 B2B 这种比价节奏里就是实打实的优势。</p>
+              <p>第二个改变是错误率。手动建单最容易出的不是算错价格，而是漏项——客户在第三封邮件里加了两个规格，填单时只照着第一封抄。现在 Hermes 是读完整串来信再提取，缺项还会主动标出来，等于在流程里加了一道校对。店主的角色从「录入员」退回到「审核人」，这才是他真正该待的位置。（来源：Reddit r/hermesagent 用户分享，经 Hermes 官方 User Stories 收录）</p>
+            </div>
+          </div>
+        </div>
+        <div class="click-hint"><span class="arrow">▼</span> 点击展开详细步骤</div>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- END Day 159 -->
 <!-- DAILY_CASES_END -->
 </main>
 <footer>
