@@ -266,12 +266,12 @@
   <p>每天 2–3 个真实场景 · 跨行业 · 跨职业 · 点击展开详细操作</p>
   <div class="stats">
     <span class="stat-btn-wrap">
-      <span class="stat-btn" id="days-stat-btn">📅 累计 <strong id="days-count">159</strong> 天 <span class="arrow-down">▾</span></span>
+      <span class="stat-btn" id="days-stat-btn">📅 累计 <strong id="days-count">160</strong> 天 <span class="arrow-down">▾</span></span>
       <div class="dropdown" id="days-dropdown"></div>
     </span>
-    <span>📋 累计 <strong>344</strong> 个案例</span>
+    <span>📋 累计 <strong>346</strong> 个案例</span>
     <span class="stat-btn-wrap">
-      <span class="stat-btn" id="industry-stat-btn">🏭 覆盖 <strong id="industry-count">253</strong> 个行业</span>
+      <span class="stat-btn" id="industry-stat-btn">🏭 覆盖 <strong id="industry-count">254</strong> 个行业</span>
       <div class="dropdown" id="industry-dropdown"></div>
     </span>
   </div>
@@ -15589,6 +15589,94 @@
   </div>
 </div>
 <!-- END Day 159 -->
+
+<!-- 📅 2026-12-08 (Day 160) -->
+<div class="day-section" id="day-160">
+  <div class="day-header">
+    <div class="dot"></div>
+    <h2>Day 160</h2>
+    <span class="date-badge">2026.12.08</span>
+  </div>
+  <div class="cases-row">
+    <div class="case-card" onclick="this.classList.toggle('active')">
+      <div class="case-card-inner">
+        <div class="emoji">🍄</div>
+        <div class="case-title">「两轮猴头菇全程不用守夜」— 家庭菇房种植者让 Hermes 每 30 分钟读温湿度与 CO₂，超阈值自动开风机加湿、十分钟后再复查</div>
+        <div class="case-subtitle">菌菇对温湿度和二氧化碳极敏感，半小时不看就可能过湿缺氧，夜里爬起来看表、手动开风机→装菌菇房技能接树莓派传感器与继电器，读数据、对阈值、动作、复查、异常推手机</div>
+        <div class="tags">
+          <span class="tag industry">食用菌种植</span>
+          <span class="tag role">菇房种植者</span>
+          <span class="tag">传感器联动</span>
+          <span class="tag">阈值告警</span>
+          <span class="tag">定时巡检</span>
+        </div>
+        <div class="case-section">
+          <h4>💡 痛点</h4>
+          <p>种蘑菇和种菜最大的区别是，菌菇不给你留犯错的时间。一顶棚的猴头菇，发菌期要求二十二到二十四度、湿度八成五上下、二氧化碳不能超过八百个 ppm——这三个数字只要有一个跑偏，不是慢慢变差，而是几个小时内就出问题：湿度上去了、风没跟上，菌丝就闷着缺氧，子实体长出来是畸形的；湿度掉下去，表面干结，原基直接憋死在袋口。人守着的时候还好，看一眼表、开一下风机、补一次雾，可人不可能一直守着。夜里三四点温度掉下去、加湿器卡住、风机被误关，这些都发生在睡着的时候。</p>
+          <p>他原来的做法是定闹钟起来看两三次，白天靠随手记在小本子上。问题是菌菇的生长是连续的，而人的观察是离散的，中间那段空白只能靠猜。更麻烦的是「动作之后有没有用」这件事没法确认：开了风机，CO₂ 到底降没降、降够没降够，得等下一轮自己再去看一眼，而这一轮可能就是两小时以后。两批猴头菇种下来，烂菇不少，翻本子也说不清当时到底哪个环节出的错——记录的空白，比技术本身更让人头疼。</p>
+        </div>
+        <div class="case-section">
+          <h4>🛠️ 解决方案</h4>
+          <p>他的做法是把「看表、判断、动手、复查」这一整轮动作交给 Hermes，而不是只装一个会响的报警器。硬件是他本来就有的那套：树莓派上的温湿度传感器、二氧化碳传感器，加上控制风机和加湿器的继电器。软件这一层，他给 Hermes 装了一个菌菇房技能（GitHub 上的 setasoma/mycodo-hermes-skill），把菌种、生长期、对应的温湿度与 CO₂ 阈值写进档案——猴头菇发菌期一套数、原基分化期另一套数，不是全棚一个拍脑袋的标准。</p>
+          <p>关键在于它跑的是一个闭环，而不是单次查询：每三十分钟读一次数据，对照当前生长期该有的阈值，超了就开风机或者加湿，然后过十分钟再读一遍，确认这个动作到底有没有把指标拉回来。这一「复查」步是整个方案里最值钱的地方——它把「我做了个动作」和「问题解决了」区分开，没解决就在报告里标红，而不是假装处理过了。每轮的读数、动作和摄像头照片一起推到他手机上，他改过的设定值会被记下来，下一轮按新的来。</p>
+        </div>
+        <div class="case-detail">
+          <div class="case-detail-inner">
+            <h3>📋 详细操作步骤</h3>
+            <p><strong>Step 1：按菌种和生长期建一份档案，先让它判一次当前状态</strong><br><code>先按猴头菇建一份档案：现在在发菌期，温度目标 22-24 度、湿度 85% 左右、CO₂ 别超 800ppm。把当前读数和阈值对一遍，告诉我哪个指标不合格</code></p>
+            <p><strong>Step 2：每 30 分钟跑一轮闭环，动作之后必须复查</strong><br><code>每 30 分钟自动跑一轮：读温湿度、CO₂，超出该生长期阈值就开风机或加湿；动作后 10 分钟再读一次确认真的改善了，没改善就在报告里标红</code></p>
+            <p><strong>Step 3：每轮出图文报告推手机，人工改过的设定优先</strong><br><code>每轮生成一份带摄像头照片的状态报告推到我手机；我手动改过设定值就记下来，下一轮按新的来，别自己乱改</code></p>
+            <div class="case-section">
+              <h4>🎯 效果</h4>
+              <p>实际跑完两轮猴头菇，从定植到采收，夜里的守夜动作基本消失了。温度掉下去、湿度顶上去、CO₂ 超标，这些以前要等人醒过来的事，现在半小时内就会被处理，而且处理完还会自己验一遍——他早上看到的不是「昨晚可能出过问题」，而是「昨晚三点十七分 CO₂ 到了八百六，开了风机，三点二十七分降到六百四」这样一条有头有尾的记录。</p>
+              <p>比省下守夜时间更长远的价值在积累上：作者把这两轮里踩过的二十一个坑全部写进了技能，什么时候该通风、加湿器开多久会过头、传感器读数漂移怎么校准，这些原本只存在于他脑子里的经验变成了可以复用的配置。换种平菇或者香菇，不用重写流程，只改一份阈值配置就能跑起来。（来源：GitHub setasoma/mycodo-hermes-skill，实测两轮猴头菇从定植到采收）</p>
+            </div>
+          </div>
+        </div>
+        <div class="click-hint"><span class="arrow">▼</span> 点击展开详细步骤</div>
+      </div>
+    </div>
+    <div class="case-card" onclick="this.classList.toggle('active')">
+      <div class="case-card-inner">
+        <div class="emoji">🍇</div>
+        <div class="case-title">「打药有据可查，账目月底自动出」— 家族农场管理者让 Hermes 接气象站算病害风险，一句话语音记账、拍照判叶、按约定分摊</div>
+        <div class="case-subtitle">农事全记在脑子里和聊天记录里，谁哪天打了多少硫磺说不清，霜霉病靠看天猜，几家人的共同开销月底算不明白→按地块分频道的 Discord + 气象站数据每晚算农艺指标 + 语音记账 + 月底自动结算</div>
+        <div class="tags">
+          <span class="tag industry">葡萄种植与家庭农场</span>
+          <span class="tag role">家族农场管理者</span>
+          <span class="tag">病害预警</span>
+          <span class="tag">语音记账</span>
+          <span class="tag">分摊结算</span>
+        </div>
+        <div class="case-section">
+          <h4>💡 痛点</h4>
+          <p>西班牙加泰罗尼亚的 Mas Oller 农场，一百五十三株梅洛，加上菜园和果园，由几家人一起管。这种「几家人共用一片地」的模式，麻烦从来不在种地上，而在协调上。农事记录基本靠记忆和聊天软件：谁哪天给哪几行葡萄打了硫磺、用了多少、浓度多少，全散在各自的手机里，等到要复盘或者卖给酒庄做溯源时，谁也说不全。打药这件事还有另一层风险——不是记不记得，而是记录本身在农残检测和有机认证上是要拿得出手的凭证。</p>
+          <p>病害更难缠。葡萄霜霉病不看天就发病，等叶片背面出现油渍状斑块、再转成白色霉层的时候，最佳防治窗口已经过去了。传统做法是看天气预报、凭经验估，「这几天闷、可能有雨，那就提前打一遍」——打早了浪费药也增加抗性，打晚了就是减产甚至毁园。而几家人的共同开销，月底翻聊天记录一笔笔对，油费、药费、雇工、修水泵，谁垫的钱、谁该分摊多少，每次都要吵一回。</p>
+        </div>
+        <div class="case-section">
+          <h4>🛠️ 解决方案</h4>
+          <p>他的思路是给农场建一个「数字底座」，把散在各处的信息收到一个地方。第一步是让 Hermes 建一个自己的 Discord 服务器，按地块分频道——葡萄园一个、菜园一个、果园一个，讨论和记录各自归位，不会混在一起。第二步是接上农场气象站的历史数据（Home Assistant 采集、InfluxDB 存），每晚算一次四项农艺指标，其中专门算葡萄霜霉病的感染风险，超过阈值就在葡萄园频道里提醒明天该不该打药。这就把「看天猜」换成了「按数据算」。</p>
+          <p>第三步是让记录这件事变得不费力：干活的人不需要打开表格，只要在频道里发一句加泰罗尼亚语语音——「今天给五行葡萄打了硫磺，两公斤」——Hermes 自动记下日期、用药、用量和说话的人。语音这个入口是整个设计的要害，因为田间地头手上是泥、戴着手套，没人会掏手机填表。最后一块是账：各家共同开销按事先约定好的比例分摊，月底自动出一张结算单，不用再翻聊天记录对账。</p>
+        </div>
+        <div class="case-detail">
+          <div class="case-detail-inner">
+            <h3>📋 详细操作步骤</h3>
+            <p><strong>Step 1：接气象站数据，每晚算四项指标，重点盯霜霉病风险</strong><br><code>接上农场气象站的历史数据，每晚算一次四项农艺指标——重点给我葡萄霜霉病的感染风险，超阈值就在葡萄园频道提醒我明天该不该打药</code></p>
+            <p><strong>Step 2：语音说一句就自动记账，不用填表</strong><br><code>我发语音说“今天给五行葡萄打了硫磺，两公斤”，你自动记下日期、用药、用量和是谁说的，不用我再填表</code></p>
+            <p><strong>Step 3：拍照判叶（给两种判断和依据），月底按约定分摊出结算单</strong><br><code>叶子有异常我拍照发你，你给出两种判断和各自依据；再把各家共同开销按约定分摊，月底出一张结算单</code></p>
+            <div class="case-section">
+              <h4>🎯 效果</h4>
+              <p>最直接的变化是记录终于完整了。以前打药记录是「大概上个月吧，打了两次」，现在是一条条带日期、带用量、带操作人的条目，随时能调出来——这在有机认证和给酒庄做溯源时是硬通货。而且因为入口是语音，记录是发生在干活当下的，不是事后补的，补记最容易出的错（记错行、记错药）自然就少了。</p>
+              <p>病害预警从「看叶猜」变成「每晚按数据算」，意味着可以在感染风险上来之前就把药打下去，而不是等看见斑块再救。几家分摊的账也一样：月底一张结算单，谁垫了多少、该收多少，白纸黑字，省掉的是一场家庭会议。这套东西的价值不在于某一个环节有多智能，而在于它把「各记各的」变成了「一个农场一套账、一套数据」。（来源：hugoprat.com 公开的 Mas Oller 家庭农场案例，153 株梅洛）</p>
+            </div>
+          </div>
+        </div>
+        <div class="click-hint"><span class="arrow">▼</span> 点击展开详细步骤</div>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- END Day 160 -->
 <!-- DAILY_CASES_END -->
 </main>
 <footer>
