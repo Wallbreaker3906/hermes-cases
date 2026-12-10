@@ -266,12 +266,12 @@
   <p>每天 2–3 个真实场景 · 跨行业 · 跨职业 · 点击展开详细操作</p>
   <div class="stats">
     <span class="stat-btn-wrap">
-      <span class="stat-btn" id="days-stat-btn">📅 累计 <strong id="days-count">161</strong> 天 <span class="arrow-down">▾</span></span>
+      <span class="stat-btn" id="days-stat-btn">📅 累计 <strong id="days-count">162</strong> 天 <span class="arrow-down">▾</span></span>
       <div class="dropdown" id="days-dropdown"></div>
     </span>
-    <span>📋 累计 <strong>348</strong> 个案例</span>
+    <span>📋 累计 <strong>350</strong> 个案例</span>
     <span class="stat-btn-wrap">
-      <span class="stat-btn" id="industry-stat-btn">🏭 覆盖 <strong id="industry-count">256</strong> 个行业</span>
+      <span class="stat-btn" id="industry-stat-btn">🏭 覆盖 <strong id="industry-count">257</strong> 个行业</span>
       <div class="dropdown" id="industry-dropdown"></div>
     </span>
   </div>
@@ -15765,6 +15765,94 @@
   </div>
 </div>
 <!-- END Day 161 -->
+
+<!-- 📅 2026-12-10 (Day 162) -->
+<div class="day-section" id="day-162">
+  <div class="day-header">
+    <div class="dot"></div>
+    <h2>Day 162</h2>
+    <span class="date-badge">2026.12.10</span>
+  </div>
+  <div class="cases-row">
+    <div class="case-card" onclick="this.classList.toggle('active')">
+      <div class="case-card-inner">
+        <div class="emoji">🚰</div>
+        <div class="case-title">「报价单在工地就出，不用回办公室」— 排水施工队老板让 Hermes 在 Telegram 里出 PDF 报价和发票，客户、进度、库存、保养记在一处</div>
+        <div class="case-subtitle">报价得回办公室开电脑、发票库存保养各在各的表、工地上只能先记纸上，一单拖两天→Hermes 口述一项工程就出 PDF 报价单并归到客户档案，管件低于安全库存和设备到保养日主动提醒，月底自动对开票与收款</div>
+        <div class="tags">
+          <span class="tag industry">管道疏通与排水工程</span>
+          <span class="tag role">排水施工队老板</span>
+          <span class="tag">移动开单</span>
+          <span class="tag">台账归集</span>
+          <span class="tag">到期提醒</span>
+        </div>
+        <div class="case-section">
+          <h4>💡 痛点</h4>
+          <p>这摊生意是一个人扛的：接单、看现场、报价、开票、买管件，全是他。麻烦在于这些活各自长在不同的地方——报价单要用电脑上的表格做，发票在另一个软件里，客户往来记在本子和微信里，管件库存是一张谁都不常打开的 Excel，设备保养日期写在他脑子里。人在工地，客户当场问「这个多少钱」，他只能先掏出手机记一笔，回办公室再补成正式报价单，一单从现场到发出报价常常拖到第二天。</p>
+          <p>拖的代价不只是慢。客户等报价的这一天里，隔壁队可能已经把价报过去了；补单的时候还得回想「是三米还是三米五、DN110 还是 DN160、两个弯头还是三个」，凭记忆写错一个数，后面报价、备料、开票全跟着错。月底更乱：开出去的票和收到的钱对不上，得把票据一笔笔翻出来核，往往核到半夜，还常有几十上百的差额不知道落在哪一单上。库存和设备是另一个盲区——等到要下料才发现某种弯头没了，等到设备在工地趴窝才发现保养期早过了。</p>
+        </div>
+        <div class="case-section">
+          <h4>🛠️ 解决方案</h4>
+          <p>他做的事其实只有一件：把「办公室」搬进手机里的 Telegram。报价、发票、客户档案、工程进度、管件库存、设备保养这六本账不再各在各的表里，而是归到一处，由 Hermes 统一记账。先跑通一个最朴素的入口——说一个客户名，就能报出这家人的往来记录和还欠多少，确认这本账确实连得起来，后面才往里加功能。</p>
+          <p>日常最常用的是第二层：在工地口述一句「某小区换三米 DN110 管、两个弯头、人工半天」，Hermes 按他自己的价目表出 PDF 报价单，同时把这一笔记进该客户的档案和工程进度——报价单发出去的那一刻，账已经记好了，不存在「回去再补」。第三层是守两头：管件掉到安全库存以下、设备到保养日期，主动提醒；月底把开票和收款对一遍，对不上的列成差额表给他核，而不是让他自己去翻票据找。这三层合起来，把「人在工地只能记纸上」变成了「在工地就把单子开完、账记完」。（来源：Reddit r/hermesagent 第一人称分享，经 Hermes 官方 User Stories 收录）</p>
+        </div>
+        <div class="case-detail">
+          <div class="case-detail-inner">
+            <h3>📋 详细操作步骤</h3>
+            <p><strong>Step 1：先把六本账接进来，跑通一次查客户</strong><br><code>把我这摊都接进来：报价、发票、客户档案、工程进度、管件库存、设备保养各建一档，先跑通「我说一个客户名，你报出他的往来和欠款」</code></p>
+            <p><strong>Step 2：工地口述一项工程，当场出 PDF 报价并归档</strong><br><code>我在工地口述「某小区换 3 米 DN110 管、两个弯头、人工半天」，按我的价目表出 PDF 报价单，同时记进这个客户的档案和工程进度</code></p>
+            <p><strong>Step 3：库存与保养到期提醒，月底自动对账</strong><br><code>管件掉到安全库存以下、设备到保养日期就提醒我；月底把开票和收款对一遍，对不上的列成差额表给我核</code></p>
+            <div class="case-section">
+              <h4>🎯 效果</h4>
+              <p>当事人自己的说法是：报价、开票、客户、进度、库存、设备，全在 Telegram 上办完——「从工地、从卡车里」就把单子出了，不用回办公室补。最直接的变化是报价的时差没了：客户在现场问价，他当场口述、当场出 PDF 发过去，不用等到第二天。</p>
+              <p>第二层变化在错漏上。报价单是从同一份记录里生出来的，报价、备料、开票用的是同一组数字，不会出现「报的是 DN110、备的是 DN160」这种事；月底对账也不用再翻票据，差额表直接指到具体哪一单。库存和保养的提醒则把两次「到工地才发现」提前成了「出门前就知道」——该补的管件先补，该保养的设备先保养，不至于在客户楼下停半天工。</p>
+            </div>
+          </div>
+        </div>
+        <div class="click-hint"><span class="arrow">▼</span> 点击展开详细步骤</div>
+      </div>
+    </div>
+    <div class="case-card" onclick="this.classList.toggle('active')">
+      <div class="case-card-inner">
+        <div class="emoji">⚙️</div>
+        <div class="case-title">「拍张照片说几个尺寸就出图纸」— 小机加工师傅让 Hermes 用 FreeCAD 建参数化模型，出三视图和 STEP，改版只改一个数</div>
+        <div class="case-subtitle">客户只发照片加几个口头尺寸、不会 CAD 只能等人建模、改一版又半天→Hermes 按照片建参数化模型，把估算尺寸单独标出来，出三视图与 STEP 并做可加工性检查，客户改尺寸只改参数重出</div>
+        <div class="tags">
+          <span class="tag industry">机加工与手板打样</span>
+          <span class="tag role">机加工车间师傅</span>
+          <span class="tag">参数化建模</span>
+          <span class="tag">图纸输出</span>
+          <span class="tag">可加工性检查</span>
+        </div>
+        <div class="case-section">
+          <h4>💡 痛点</h4>
+          <p>小机加工车间接的打样单，起点几乎都是同一句话加一张照片：「照这个做，外形一百二乘八十，孔距六十，板厚八。」客户手里往往没有图纸，就算有也是别人家的旧图，尺寸对不上他要的东西。师傅会开机、会看图纸、会判断怎么装夹，但不会建模——把一张照片变成能上机床的图纸，得回电脑上一个特征一个特征地画，快则一两个小时，复杂的要半天。</p>
+          <p>更难受的是改版。打样这行的常态就是改：客户看了图说孔距再大十毫米、板厚改六、这里倒个角，每改一次就要重新打开模型、找到那个特征、改完再重新出图，又是小半天。车间里的机床等人，人在电脑前画图，这段时间既不出活也不挣钱。要是请外面的绘图帮忙，一次几百块，来回沟通两三轮，报价里的利润基本就没了；不问客户就直接开料，做错了料钱和工时全自己吞。</p>
+        </div>
+        <div class="case-section">
+          <h4>🛠️ 解决方案</h4>
+          <p>他的路子是把「建模」这一段的门槛降到说话：照片发给 Hermes，关键尺寸口述给它，剩下的交给 FreeCAD 在后台完成。但这个流程里有一个很关键的约束他一开始就定死了——哪些尺寸是他报的、哪些是模型按照片比例估的，必须单独标出来。打样最怕的不是画得慢，是拿一个「看着像」的估测尺寸直接开料，所以估算值要显式列出，等他确认或者去问客户，模型才算定稿。</p>
+          <p>模型出来之后不停在三维上，直接出三视图和 STEP 文件——STEP 是给下游用的，客户或者外协拿过去能直接接着做。同时让它顺手做一次可加工性检查：哪里需要二次装夹、哪里壁厚偏薄容易变形、哪几个孔会和别的特征干涉，列成清单给他看。这一步的价值在于把问题挪到开料之前，而不是做到一半在机床上发现。最后是改版：客户改了尺寸，他只说改哪个参数，图和模型重出；同类零件做第二遍时，把整套流程存成技能直接套用。（来源：X 用户 @Gsabin86 的 FreeCAD + Hermes 实测分享）</p>
+        </div>
+        <div class="case-detail">
+          <div class="case-detail-inner">
+            <h3>📋 详细操作步骤</h3>
+            <p><strong>Step 1：照片加口述尺寸，建参数化模型并标出估算值</strong><br><code>照片发你，尺寸我口述：外形 120×80、孔距 60、板厚 8——按照片形状建参数化模型，哪些尺寸是你估的、哪些要我再确认，单独标出来</code></p>
+            <p><strong>Step 2：出三视图和 STEP，先做一次可加工性检查</strong><br><code>出三视图和 STEP 文件，顺手做一次可加工性检查：哪里要二次装夹、哪里壁厚偏薄、哪几个孔会干涉，列成清单</code></p>
+            <p><strong>Step 3：改版只改参数，同类零件存成技能复用</strong><br><code>客户改尺寸我只说改哪个参数，你重出图纸和模型；把这套流程存成技能，下次同类零件直接套</code></p>
+            <div class="case-section">
+              <h4>🎯 效果</h4>
+              <p>按当事人的说法，这一步从「回电脑建模半天」变成了「现场拍张照、说几个尺寸就出图纸和模型」，改版只改一个参数——他形容这是车间里的 game changer。对小车间来说，省下的不只是画图那几个小时，而是接单的节奏：客户当面问「这个能不能做、多少钱」，以前得说「我看一下图再回你」，现在现场就能给个准话。</p>
+              <p>可加工性清单是另一个隐性收益。二次装夹、薄壁、孔位干涉这些问题原来是在机床上撞出来的，撞出来就意味着废一件料加半天工时；现在开料之前就在纸上标好了，报价时能把工时算进去，做的时候也知道先装哪一面。估算尺寸单独标注这一条则守住了底线——模型再快，也不能拿估出来的数直接下料。</p>
+            </div>
+          </div>
+        </div>
+        <div class="click-hint"><span class="arrow">▼</span> 点击展开详细步骤</div>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- END Day 162 -->
 <!-- DAILY_CASES_END -->
 </main>
 <footer>
