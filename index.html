@@ -266,12 +266,12 @@
   <p>每天 2–3 个真实场景 · 跨行业 · 跨职业 · 点击展开详细操作</p>
   <div class="stats">
     <span class="stat-btn-wrap">
-      <span class="stat-btn" id="days-stat-btn">📅 累计 <strong id="days-count">162</strong> 天 <span class="arrow-down">▾</span></span>
+      <span class="stat-btn" id="days-stat-btn">📅 累计 <strong id="days-count">163</strong> 天 <span class="arrow-down">▾</span></span>
       <div class="dropdown" id="days-dropdown"></div>
     </span>
-    <span>📋 累计 <strong>350</strong> 个案例</span>
+    <span>📋 累计 <strong>352</strong> 个案例</span>
     <span class="stat-btn-wrap">
-      <span class="stat-btn" id="industry-stat-btn">🏭 覆盖 <strong id="industry-count">257</strong> 个行业</span>
+      <span class="stat-btn" id="industry-stat-btn">🏭 覆盖 <strong id="industry-count">259</strong> 个行业</span>
       <div class="dropdown" id="industry-dropdown"></div>
     </span>
   </div>
@@ -15853,6 +15853,94 @@
   </div>
 </div>
 <!-- END Day 162 -->
+
+<!-- 📅 2026-12-11 (Day 163) -->
+<div class="day-section" id="day-163">
+  <div class="day-header">
+    <div class="dot"></div>
+    <h2>Day 163</h2>
+    <span class="date-badge">2026.12.11</span>
+  </div>
+  <div class="cases-row">
+    <div class="case-card" onclick="this.classList.toggle('active')">
+      <div class="case-card-inner">
+        <div class="emoji">🖧</div>
+        <div class="case-title">「屋里每台设备接在哪个口，随手就能查到」— 自己维护一屋子设备的 IT 爱好者让 Hermes 每晚扫一遍网，把路由、交换机、NAS、摄像头全登记进 NetBox</div>
+        <div class="case-subtitle">设备越接越多、IP 和端口全靠记忆、表格几个月就过期，一断网就得挨个口找灯→Hermes 先做一次全量网络发现建成资产库，再挂每晚增量扫描自动补新设备、标出离线与 IP 冲突，每周一出变更小结</div>
+        <div class="tags">
+          <span class="tag industry">家庭实验室 IT 资产</span>
+          <span class="tag role">IT 爱好者</span>
+          <span class="tag">网络资产</span>
+          <span class="tag">自动巡检</span>
+          <span class="tag">变更汇总</span>
+        </div>
+        <div class="case-section">
+          <h4>💡 痛点</h4>
+          <p>家庭实验室的麻烦在于这摊活全是自己一个人干的：没有 IT 部门，没有资产系统，也没有人会替你更新文档。设备是一台一台加上去的——路由器、PoE 交换机、NAS、几台摄像头、树莓派、开发板，还有随手插上的打印机和电视盒子。每加一台，网络就复杂一层，而记录这些东西的方式往往只是脑子里记着「摄像头的静态地址是那个 2 结尾的」，加一张几个月前建的 Excel 表。</p>
+          <p>真正的成本在出故障的时候。断网了或者某台设备忽然找不到，排查基本是从零开始：先 ping，通不通；再登录路由翻 DHCP 表；再去交换机一个口一个口看指示灯，MAC 地址缩写成一半根本对不上；想起某个端口做过映射，又忘了是哪台机器占着。折腾一两个小时，最后发现只是某天上电顺序变了、DHCP 重新分配了地址。文档不是没写，是写完三个月就过期了——这三个月里新接了两台设备、挪了一个口、换了根线，没人记。</p>
+        </div>
+        <div class="case-section">
+          <h4>🛠️ 解决方案</h4>
+          <p>他的做法分两层，第一层是先把现状落成一本账。Hermes 先跑一次全量发现，把这张网上现在活着的设备一次性扫出来，按 IP、MAC、厂商、接在哪个交换机口登记进 NetBox——也就是那套正经做数据中心资产用的系统，搬到家里用。这一步的意义是：账不再是「我记得」，而是一份可以查、可以搜索、可以被程序继续维护的数据。</p>
+          <p>第二层是把这本账变成活的。挂一个每晚两点的增量扫描：新设备出现就补进资产表，消失的、换了地址的单独标出来，而他手写的备注（这台是干什么用的、放在哪个房间）绝不被覆盖——这是整个方案最关键的一条设计，机器自动填的字段和人工写的说明必须分开，混在一起就会互相覆盖，账就没人敢信了。最后每周一出一页变更小结：这周新接入几台、哪些设备离线、有没有 IP 冲突，他看一眼确认，再回去补备注。三层合起来，资产文档第一次跟得上家里的变化。（来源：virtualizationhowto.com，2026 年 10 月实测）</p>
+        </div>
+        <div class="case-detail">
+          <div class="case-detail-inner">
+            <h3>📋 详细操作步骤</h3>
+            <p><strong>Step 1：全量发现一次，把现有设备登记进 NetBox</strong><br><code>把我家这张网接进 NetBox，先跑一次全量扫描，把现有设备按 IP、MAC、厂商、接在哪个交换机口登记进去</code></p>
+            <p><strong>Step 2：挂成每晚增量扫描，人工备注不许覆盖</strong><br><code>设成每天夜里两点做增量扫描：发现新设备就补进资产表，标出消失或换了地址的，我手动写的备注别覆盖</code></p>
+            <p><strong>Step 3：每周一出一页变更小结，确认后再改备注</strong><br><code>每周一给我一页变更小结：这周新接入几台、哪些设备离线、有没有 IP 冲突，我确认后再改备注</code></p>
+            <div class="case-section">
+              <h4>🎯 效果</h4>
+              <p>最直接的变化是这本账不再过期。以前查「三楼那个摄像头接在哪台交换机的哪一口」得翻记忆、翻表、翻交换机灯，现在搜一下就有；IP 冲突这种肉眼极难发现的问题，也会在每周小结里被点名，不用等到网瘫了才回头找。</p>
+              <p>作者自己的说法是，增量扫描让他的家庭实验室记录一直保持最新——这句话的分量在于「一直」两个字。手写文档的问题从来不是写不出来，而是写过一次就停在那个时间点；而现在每晚扫、每周总，账跟着网一起变，等于把一件永远做不完的杂事交给了机器。</p>
+            </div>
+          </div>
+        </div>
+        <div class="click-hint"><span class="arrow">▼</span> 点击展开详细步骤</div>
+      </div>
+    </div>
+    <div class="case-card" onclick="this.classList.toggle('active')">
+      <div class="case-card-inner">
+        <div class="emoji">🛎️</div>
+        <div class="case-title">「老人按一下，家人手机就响，全套在家里的机器上跑」— 给 89 岁独居祖父做改造的孙辈让 Hermes 装好 Home Assistant 接 Zigbee，再写一块老人看得懂的大字面板</div>
+        <div class="case-subtitle">夜里起夜、上下楼梯没人知道，市面监护套装要月费数据还上云，老人也不会用手机 App→Hermes 自己装 Home Assistant、接 Zigbee 网关，把紧急按钮和门磁人体感应连成本地系统，再写一块只会放大字按钮的平板面板</div>
+        <div class="tags">
+          <span class="tag industry">适老化改造</span>
+          <span class="tag role">独居老人家属</span>
+          <span class="tag">居家安防</span>
+          <span class="tag">本地部署</span>
+          <span class="tag">老人界面</span>
+        </div>
+        <div class="case-section">
+          <h4>💡 痛点</h4>
+          <p>89 岁独居，最怕的两件事都发生在没人看见的时候：夜里起夜在卫生间滑倒，或者上下楼梯踩空。这两处恰好是家里最没有监控、也最难装监控的地方。请人陪护不现实，装摄像头老人不接受，剩下的选择就是市面上的监护套装——月费、绑 App、数据传到厂商云上，一年下来几百上千，还多了一个「网断了就不管用」的隐患。</p>
+          <p>就算买了套装，还有一层更隐蔽的问题：那是给年轻人设计的。App 里三层菜单、滑动切换、小字提示，老人学不会也不想学，最后套装退化成一个摆设，家人手机上装了一堆通知，真正出事那次反而被日常的误报淹掉了。做这件事的孙辈要的不是更多数据，而是一个老人愿意按、按了真的有人知道的按钮。</p>
+        </div>
+        <div class="case-section">
+          <h4>🛠️ 解决方案</h4>
+          <p>整套东西做在自己家里，不落别人的服务器。Hermes 在这台 Mac mini 上把 Home Assistant 装好，接一个 Zigbee USB 网关当无线底座，把楼梯口和床头的紧急按钮、门磁、人体感应器一台台配对进来——先只跑通一件最小的事：按一下，家人手机上就响。这一步通了，说明从按钮到网关到家中的主机再到手机这条链路是自己的、可控的、不依赖任何月费。</p>
+          <p>第二层是界面。给老人做的平板面板只放大字按钮：叫人、开灯、看今天有没有异常，配色对比强、能语音播报，不放任何需要滑动的菜单、不放需要点的二级页——老人不需要「功能」，需要一眼看得懂的三个按钮。第三层是守夜：夜里十点到早上六点，楼梯口或卫生间长时间没动静就推家人手机；每天早上八点一份昨夜活动小结当底噪，让家人知道系统还活着、老人昨夜起过几次。这些规则、这块面板，作者说都是 Hermes 自己写出来的。（来源：X @AlexanderMann，2026）</p>
+        </div>
+        <div class="case-detail">
+          <div class="case-detail-inner">
+            <h3>📋 详细操作步骤</h3>
+            <p><strong>Step 1：装 Home Assistant、接 Zigbee 网关，先跑通「按一下就响」</strong><br><code>在这台 Mac mini 上装好 Home Assistant，接上 Zigbee USB 网关，把楼梯口和床头的紧急按钮、门磁、人体感应都配对进来，先跑通"按一下我手机上就响"</code></p>
+            <p><strong>Step 2：做一块老人看得懂的大字平板面板</strong><br><code>做一块老人用的平板面板：只放大字按钮——叫人、开灯、看今天有没有异常，配色对比强、能语音播报，别放任何要滑动的菜单</code></p>
+            <p><strong>Step 3：设夜间异常提醒，每天早八点给一份昨夜小结</strong><br><code>设成夜里十点到早上六点，楼梯口或卫生间长时间没动静就推我手机；每天早八点给我一份昨夜活动小结</code></p>
+            <div class="case-section">
+              <h4>🎯 效果</h4>
+              <p>按当事人的说法，整套系统本地运行、没有月费，老人按一下按钮家人手机就响；连自定义的那块面板都是 Hermes 自己写出来的。对一个独居老人家庭来说，省下的月费只是明面上的那一层。</p>
+              <p>真正变的是「有没有人知道」这件事。以前夜里起夜是一次没人看见的独处，现在楼梯口和卫生间有动静、有按钮；早上那份活动小结，让家人不用每天打电话问「昨晚睡得怎么样」也能心里有数。而因为它是本地的、是给这位老人量身写的一块面板，老人愿意按，也就不再是装给子女看的样子货。</p>
+            </div>
+          </div>
+        </div>
+        <div class="click-hint"><span class="arrow">▼</span> 点击展开详细步骤</div>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- END Day 163 -->
 <!-- DAILY_CASES_END -->
 </main>
 <footer>
