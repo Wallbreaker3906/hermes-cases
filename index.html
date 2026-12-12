@@ -266,12 +266,12 @@
   <p>每天 2–3 个真实场景 · 跨行业 · 跨职业 · 点击展开详细操作</p>
   <div class="stats">
     <span class="stat-btn-wrap">
-      <span class="stat-btn" id="days-stat-btn">📅 累计 <strong id="days-count">163</strong> 天 <span class="arrow-down">▾</span></span>
+      <span class="stat-btn" id="days-stat-btn">📅 累计 <strong id="days-count">164</strong> 天 <span class="arrow-down">▾</span></span>
       <div class="dropdown" id="days-dropdown"></div>
     </span>
-    <span>📋 累计 <strong>352</strong> 个案例</span>
+    <span>📋 累计 <strong>354</strong> 个案例</span>
     <span class="stat-btn-wrap">
-      <span class="stat-btn" id="industry-stat-btn">🏭 覆盖 <strong id="industry-count">259</strong> 个行业</span>
+      <span class="stat-btn" id="industry-stat-btn">🏭 覆盖 <strong id="industry-count">261</strong> 个行业</span>
       <div class="dropdown" id="industry-dropdown"></div>
     </span>
   </div>
@@ -15941,6 +15941,94 @@
   </div>
 </div>
 <!-- END Day 163 -->
+
+<!-- 📅 2026-12-12 (Day 164) -->
+<div class="day-section" id="day-164">
+  <div class="day-header">
+    <div class="dot"></div>
+    <h2>Day 164</h2>
+    <span class="date-badge">2026.12.12</span>
+  </div>
+  <div class="cases-row">
+    <div class="case-card" onclick="this.classList.toggle('active')">
+      <div class="case-card-inner">
+        <div class="emoji">🧾</div>
+        <div class="case-title">「2897 行询价清单，10 分钟填完」— 一人对接多家企业的询价专员，让 Hermes 把清单按品类切块、几台电脑各挂一个飞书机器人按规则领活，填完带任务号回执</div>
+        <div class="case-subtitle">几千行物料要逐项填询价来源、供应商和参考价，一个人加班三天也填不完，越填越容易串行→先把分派规则定死再切块，每个机器人只领自己那块，回执必须带任务号和文件路径，最后由 Hermes 汇总核验空缺</div>
+        <div class="tags">
+          <span class="tag industry">采购询价外包</span>
+          <span class="tag role">采购询价专员</span>
+          <span class="tag">任务分派</span>
+          <span class="tag">多机协作</span>
+          <span class="tag">回执核验</span>
+        </div>
+        <div class="case-section">
+          <h4>💡 痛点</h4>
+          <p>这类活的形态很固定：客户（或者上游的总包）丢过来一份物料清单，几千行，每一行是一个品名加规格，要求把「询价来源、供应商、参考价」三列填满。单看一行不复杂，难的是行数——一个人从头填到尾，是按天算的工，甲方估价时用的就是「两个人加班三天」这个量级。</p>
+          <p>更麻烦的是越往后越容易出事。连续填几百行之后，注意力会滑，上一行的供应商写到下一行的产品上、参考价填了别家的报价，这种错误混在几千行里根本看不出来，等交回去被客户挑出来，返工的成本比一开始就慢一点更高。而想加人分摊也不轻松：谁填了哪一段、填到第几行、交回来的是不是最新版本——靠群里喊一句「我填完了」，合并时对不上就全靠人工比对。</p>
+        </div>
+        <div class="case-section">
+          <h4>🛠️ 解决方案</h4>
+          <p>关键的一步是先定规则、再开工。这份清单按品类切成若干块，每块明确写清要填哪几列、行号区间是多少、交给谁；然后给每一台参与协作的电脑各挂一个飞书机器人，机器人只负责把「属于你那块」下发到对应的群里——分工在开工之前就已经确定，不是边干边抢。</p>
+          <p>第二层是回执。每一块填完必须交回一条带任务号和文件路径的回执，这不是形式主义，而是让「干完了没有」变成可判定的事实：没有回执就是没干，不用去猜、不用去问。最后由 Hermes 收齐回执逐块核对，把重复的、空白的列出来补，合成一张总表和一份缺口清单。这里的分工要看清：群只是传输层，真正把事情撑起来的是那套分派规则和回执约定。（来源：Hermes 中文社区日报 2026-08-13 记录的群内实测）</p>
+        </div>
+        <div class="case-detail">
+          <div class="case-detail-inner">
+            <h3>📋 详细操作步骤</h3>
+            <p><strong>Step 1：先定分派规则，再按品类切块</strong><br><code>把这份 2897 行的物料清单按品类切成几块，每块写清要填哪几列——询价来源、供应商、参考价，先定好分派规则再开干</code></p>
+            <p><strong>Step 2：每台电脑挂一个机器人，按规则下发，回执带任务号</strong><br><code>给每台电脑挂一个飞书机器人，按规则把对应的块下发到群里，各自只填自己那块，填完回执带上任务号和文件路径</code></p>
+            <p><strong>Step 3：收齐回执逐块核验，出总表和缺口清单</strong><br><code>收齐回执后逐块核对：没回执的算没干、重复和空白的列出来补，最后合成一张总表和一份缺口清单</code></p>
+            <div class="case-section">
+              <h4>🎯 效果</h4>
+              <p>2897 项清单 10 分钟填完，甲方原本估的是两个人加班三天。这个对比里真正被省掉的不只是打字时间，而是「串行」这件事本身——一个人必须一行接一行，几台机器加几个机器人却是并行的，只要分派规则清楚，块与块之间不需要互相等待。</p>
+              <p>更值得抄走的是那条回执约定。多人分工最容易烂在收尾：谁交了、谁没交、交的是哪一版，全靠人记。改成「回执带任务号和路径」之后，缺口是被清单列出来的，不是被感觉出来的，拿到总表时就已经知道哪几行还空着。</p>
+            </div>
+          </div>
+        </div>
+        <div class="click-hint"><span class="arrow">▼</span> 点击展开详细步骤</div>
+      </div>
+    </div>
+    <div class="case-card" onclick="this.classList.toggle('active')">
+      <div class="case-card-inner">
+        <div class="emoji">🍞</div>
+        <div class="case-title">「明天每款该烤多少个，打烊后算好摆在眼前」— 两人打理的社区面包店主，让 Hermes 每晚把预订、销量、剩货并成一张表，按近四周同星期给出次日产量，再按保质期倒推备料</div>
+        <div class="case-subtitle">微信预订、收银机销量、打烊剩货三本账对不上，热门款卖空、冷门款剩一筐，烤多少全凭感觉→每晚把三本账按款式并成一张表，用近四周同星期销量算次日每款产量，再对库存和保质期倒推原料用量、列出缺货清单</div>
+        <div class="tags">
+          <span class="tag industry">面包烘焙坊</span>
+          <span class="tag role">社区面包店主</span>
+          <span class="tag">日产量预测</span>
+          <span class="tag">多账合并</span>
+          <span class="tag">原料备货</span>
+        </div>
+        <div class="case-section">
+          <h4>💡 痛点</h4>
+          <p>前店后厂、两个人打理的小店，一天的信息散在三个地方：预订在微信群里一条条报，销量在收银机里按笔记录，剩货则在打烊时靠眼睛数一遍、记在一张纸上。三本账口径不同、时间点不同，谁也不肯自动合到一起，于是「今天到底卖了多少个可颂、剩了几个」这种最基本的问题，答案往往只有一个模糊的印象。</p>
+          <p>凭感觉烤的代价是双向的。热门款烤少了，下午就空盘，客人进门看一眼就走，这一单不止是丢一次生意；冷门款烤多了，打烊还剩一筐，只能扔掉或打折，直接吃掉毛利。而感觉本身还会失灵——周末和工作日差得远，下雨天客流少一半，前几天做过促销把某款带火了，这些变化它记不住，只会拿昨天的数字套今天。</p>
+        </div>
+        <div class="case-section">
+          <h4>🛠️ 解决方案</h4>
+          <p>做法是把三本账并成一本。每晚打烊后，Hermes 把当天的微信群预订、收银机销量和打烊剩货汇总成一张按款式排列的表，算出每款实际卖了多少、剩了多少——先让「昨天发生了什么」变成准数，后面才有得算。</p>
+          <p>第二层是预测。按最近四周同一个星期几的销量给次日每款一个建议产量，用「同星期」而不是简单平均，是为了避开周末和工作日的系统性差异；周末多做、雨天减量这类判断由店主自己加在上面。第三层是备料：拿到产量后按配方换算面粉、黄油、奶油的用量，对着库存和保质期先排快到期的，缺的列成补货清单。另外单独标出那些建议引导提前预订的款——通常是产能卡住的那几款，能提前做就提前做。这套流程是按 Hermes 的 file、cron、messaging 能力构建的，未附外部来源，也没有引用任何百分比或金额。</p>
+        </div>
+        <div class="case-detail">
+          <div class="case-detail-inner">
+            <h3>📋 详细操作步骤</h3>
+            <p><strong>Step 1：打烊后把预订、销量、剩货并成一张表</strong><br><code>把今天微信群预订、收银机销量和打烊剩货并成一张表，按面包款式算出每款实际卖了多少、剩了多少</code></p>
+            <p><strong>Step 2：按近四周同星期给次日产量建议</strong><br><code>按最近四周同星期的销量，给出明天每款该烤的数量——周末多做、雨天减量，标出建议引导提前预订的款</code></p>
+            <p><strong>Step 3：按保质期倒推原料用量，出补货清单</strong><br><code>对照原料库存和保质期，算出明天要备的面粉、黄油、奶油用量，先用快到期的，缺的列成补货清单</code></p>
+            <div class="case-section">
+              <h4>🎯 效果</h4>
+              <p>最直接的变化是「明天烤多少」从一个感觉变成一串数字：每款一个建议量，连同为什么这么建议的依据一起摆在面前，店主只需要在个别款上做加减——比如明天有团体订单、或者天气预报有雨。</p>
+              <p>连带的是两头都收住了：热门款有数就不会轻易空盘，冷门款按实际销量下调就不会再剩一筐；原料按保质期先后用，过期报废也跟着降。对两个人打理的小店来说，这套东西不需要额外的软件和人力，每晚打烊后自动跑一遍，成本只是把它建起来的那一次。</p>
+            </div>
+          </div>
+        </div>
+        <div class="click-hint"><span class="arrow">▼</span> 点击展开详细步骤</div>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- END Day 164 -->
 <!-- DAILY_CASES_END -->
 </main>
 <footer>
