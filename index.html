@@ -266,12 +266,12 @@
   <p>每天 2–3 个真实场景 · 跨行业 · 跨职业 · 点击展开详细操作</p>
   <div class="stats">
     <span class="stat-btn-wrap">
-      <span class="stat-btn" id="days-stat-btn">📅 累计 <strong id="days-count">164</strong> 天 <span class="arrow-down">▾</span></span>
+      <span class="stat-btn" id="days-stat-btn">📅 累计 <strong id="days-count">165</strong> 天 <span class="arrow-down">▾</span></span>
       <div class="dropdown" id="days-dropdown"></div>
     </span>
-    <span>📋 累计 <strong>354</strong> 个案例</span>
+    <span>📋 累计 <strong>356</strong> 个案例</span>
     <span class="stat-btn-wrap">
-      <span class="stat-btn" id="industry-stat-btn">🏭 覆盖 <strong id="industry-count">261</strong> 个行业</span>
+      <span class="stat-btn" id="industry-stat-btn">🏭 覆盖 <strong id="industry-count">263</strong> 个行业</span>
       <div class="dropdown" id="industry-dropdown"></div>
     </span>
   </div>
@@ -16029,6 +16029,94 @@
   </div>
 </div>
 <!-- END Day 164 -->
+
+<!-- 📅 2026-12-13 (Day 165) -->
+<div class="day-section" id="day-165">
+  <div class="day-header">
+    <div class="dot"></div>
+    <h2>Day 165</h2>
+    <span class="date-badge">2026.12.13</span>
+  </div>
+  <div class="cases-row">
+    <div class="case-card" onclick="this.classList.toggle('active')">
+      <div class="case-card-inner">
+        <div class="emoji">🐜</div>
+        <div class="case-title">「复查一个不漏，台账几分钟导出」— 3 名消杀员、200 多家客户的消杀公司老板，让 Hermes 把客户档案、布点图和药剂台账归到一处，按防治周期自动排复查</div>
+        <div class="case-subtitle">布点图、药剂用量和复查期限散在纸质作业单和微信里，卫生检查要台账只能翻单子拼，到期该复查的客户没人提醒→客户档案＋布点图＋药剂台账归一处，按防治周期自动排复查，作业照片归档成可交检查的台账</div>
+        <div class="tags">
+          <span class="tag industry">有害生物防制</span>
+          <span class="tag role">消杀公司老板</span>
+          <span class="tag">周期排单</span>
+          <span class="tag">药剂台账</span>
+          <span class="tag">照片归档</span>
+        </div>
+        <div class="case-section">
+          <h4>💡 痛点</h4>
+          <p>消杀这行的活儿是按「防治周期」转的：一家餐厅签了季度防治，就该每季度上门一次；酒店后厨鼠密度高，可能要一个月来一趟。问题在于周期的起点和上次作业日期，全写在一张纸质作业单上，单子交给客户一份、司机手上留一份，公司这边反而常常没有完整的一份。真正该复查的时候，靠的是老板翻手机里的备忘，或者等客户自己打电话来说「好像又看见蟑螂了」。</p>
+          <p>卫生检查那一关更麻烦。市场监管或者客户集团总部来查，要的是「用药台账」——每个点位用了什么药、什么剂型、多少剂量、谁操作的、什么时候做的，还得有照片佐证。这些信息本来就存在，但存在三个地方：作业单上是手写的，照片在消杀员的微信相册里，客户的布点图可能是几年前画的那张纸。突击检查当天要把它们按客户、按点位拼成一本册子，基本等于重新做一遍活。</p>
+        </div>
+        <div class="case-section">
+          <h4>🛠️ 解决方案</h4>
+          <p>第一步是把三个地方的信息收到一张客户档案上。每家客户一条记录：防治对象（鼠、蟑、蚊蝇还是白蚁）、药剂种类与剂型、上次作业日期、复查周期、合同期限，布点图也一并存进这条记录下面。这一步看起来只是「整理」，实际改的是可检索性——以前「哪几家该复查了」要一家家翻单子，现在是一个筛选条件。</p>
+          <p>第二步是排单。每天早上八点，Hermes 按防治周期算出今天该上门的和该复查的客户，按片区把单子分给三名消杀员，每单附上这家的布点图和上次发现的问题点位（比如「二楼后厨排水口鼠迹」「仓库角落蟑螂卵鞘」）。第三步是归档：消杀员拍回的作业照片和用药记录，按客户自动进台账，月底出一份能直接交检查的汇总表。这里要强调一句：照片是现场拍的，药量是现场填的，Hermes 做的是归位和汇总，不替人判断该不该用药。（本案例按 Hermes 的 file、cron、messaging 能力构建，未附外部来源）</p>
+        </div>
+        <div class="case-detail">
+          <div class="case-detail-inner">
+            <h3>📋 详细操作步骤</h3>
+            <p><strong>Step 1：把 200 多家客户整理成电子档案</strong><br><code>把「客户档案」里 200 多家的合同、布点图和历史作业单整理成电子档案，每家记清防治对象、药剂种类、上次作业日期和复查周期</code></p>
+            <p><strong>Step 2：每天早八点按周期排单，按片区分给三个人</strong><br><code>每天早八点排今天该上门的和该复查的客户，按片区给三名消杀员分单，每家附上布点图和上次发现的问题点</code></p>
+            <p><strong>Step 3：作业照片和用药记录归档，月底出台账</strong><br><code>消杀员拍回的作业照片和用药记录按客户归档进药剂台账，月底自动出一份能直接交检查的汇总表给我核对</code></p>
+            <div class="case-section">
+              <h4>🎯 效果</h4>
+              <p>最直接的变化是复查不再靠记性。以前漏掉一家，可能要等客户投诉才发现，反复几次合同就续不下去了；现在该复查的在当天早上的派单里就出现了，漏不漏是看得见的。对三名消杀员来说，出门前每单都带着布点图和上次的问题点，不用到现场再打电话问老板「这家上次弄的哪儿」，同一片区里顺路的活也能一起排，跑一趟多干两家。</p>
+              <p>台账那一头省的是整块时间。原本要突击准备一整天的资料，变成月底点一下导出的汇总表；客户要自己那份作业记录，也能单独抽出来给。要提醒的是，这套东西的准确度完全取决于录入——客户档案一开始要老老实实建全，作业记录要当天填，不然后面排出来的单子还是不准。</p>
+            </div>
+          </div>
+        </div>
+        <div class="click-hint"><span class="arrow">▼</span> 点击展开详细步骤</div>
+      </div>
+    </div>
+    <div class="case-card" onclick="this.classList.toggle('active')">
+      <div class="case-card-inner">
+        <div class="emoji">💞</div>
+        <div class="case-title">「牵线从翻半小时到几分钟出候选」— 一人管 300 多位会员的独立红娘，让 Hermes 建会员档案、硬条件先筛、再按性格与见面反馈排序</div>
+        <div class="case-subtitle">会员条件、忌讳和见面反馈散在微信聊天和纸质登记表里，牵一次线要翻半天，见完面谁满意谁不满意没人记→会员档案（含硬条件）＋硬条件先筛＋按性格与反馈排序＋回访提醒</div>
+        <div class="tags">
+          <span class="tag industry">婚恋婚介</span>
+          <span class="tag role">独立红娘</span>
+          <span class="tag">会员档案</span>
+          <span class="tag">条件匹配</span>
+          <span class="tag">回访提醒</span>
+        </div>
+        <div class="case-section">
+          <h4>💡 痛点</h4>
+          <p>独立红娘的活儿表面是「介绍人」，实际是一门信息生意：手上 300 多位会员，每个人的年龄、职业、身高、婚史、住房、家庭情况都要记得住，还要记得住那些写不进登记表的硬条件——「不接受异地」「介意抽烟」「家里要求本地户口」「不找同行」。这些多半是在微信里聊出来的，一句一句散在几百个对话框里，不翻回去就等于没有。</p>
+          <p>更难的是反馈。两个人见完面，一个说「感觉还行」，另一个说「条件不太合适」，这些话如果没有当场记下来，过两周就只剩一个模糊印象。结果就是同一个不合适的人被推给好几个人，会员开始觉得「这红娘不上心」；而真正匹配的那一对，可能因为某次推错被对方提前否掉，机会就没了。翻记录半小时、推错一个人，成本都压在红娘一个人身上。</p>
+        </div>
+        <div class="case-section">
+          <h4>🛠️ 解决方案</h4>
+          <p>第一步是建档，而且要把「硬条件」单独拎出来。纸面信息（年龄、职业、身高、婚史、住房、家庭情况）照登记表录，微信里聊出来的忌讳则一句句补进档案，并且明确标成硬条件——硬条件不是「倾向」，是碰到了就不用推。这一步的价值在于把判断前置：以前是聊到一半才发现「哦你介意抽烟」，现在是在出候选之前就已经筛掉了。</p>
+          <p>第二步是筛选和排序。来了新会员，先按硬条件筛出符合条件的 3 位候选，再在这个小池子里按性格、兴趣和过往见面反馈排序，每位附一句推荐理由和「可能踩雷的地方」——后者尤其重要，它是让红娘在开口之前就知道该提醒什么。第三步是跟进：每次见面后红娘说一句反馈，Hermes 记进档案并排下次回访；一周没进展的会员单独列出来提醒。这里要说清楚，配不配、成不成是红娘和会员的判断，Hermes 只负责把条件和反馈整理到一处、按时把该看的人摆到眼前。（本案例按 Hermes 的 file、cron、messaging 能力构建，未附外部来源）</p>
+        </div>
+        <div class="case-detail">
+          <div class="case-detail-inner">
+            <h3>📋 详细操作步骤</h3>
+            <p><strong>Step 1：把登记表照片和微信聊出来的条件建成会员档案</strong><br><code>把登记表照片和微信里聊出来的条件整理成会员档案：年龄、职业、身高、婚史、住房、家庭情况，再补上「不接受异地」「介意抽烟」这类硬条件</code></p>
+            <p><strong>Step 2：新会员进来先按硬条件筛，再排序出 3 位候选</strong><br><code>来了新会员，按硬条件先筛出 3 位候选，再按性格和兴趣排序，每位附推荐理由和可能踩雷的地方</code></p>
+            <p><strong>Step 3：见面反馈记进档案，排回访，一周没进展的列出来</strong><br><code>每次见面后我把反馈说一句，你记进档案并排下次回访；一周没进展的会员列出来提醒我跟进</code></p>
+            <div class="case-section">
+              <h4>🎯 效果</h4>
+              <p>最省的是那半小时翻记录。以前给一个新会员找对象，要在几个群和几十个对话框里来回翻，翻到最后还不一定记得住人家的忌讳；现在出候选是几分钟的事，而且候选是「已经过了硬条件」的，红娘的时间从「找」转到「谈」——判断两个人合不合适、怎么开口，这部分才是她的本事所在。</p>
+              <p>推错人的次数降下来，是这套流程真正的收益。因为每次见面的反馈都留在档案里，同一个人不会被反复推给相似的不合适对象，会员感受到的是「她记得我说过的话」。一周没进展的会员被列出来，也补上了一块最容易漏的地方——不是不匹配，是没人跟进，慢慢就凉了。</p>
+            </div>
+          </div>
+        </div>
+        <div class="click-hint"><span class="arrow">▼</span> 点击展开详细步骤</div>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- END Day 165 -->
 <!-- DAILY_CASES_END -->
 </main>
 <footer>
