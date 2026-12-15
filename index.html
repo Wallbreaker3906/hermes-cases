@@ -266,12 +266,12 @@
   <p>每天 2–3 个真实场景 · 跨行业 · 跨职业 · 点击展开详细操作</p>
   <div class="stats">
     <span class="stat-btn-wrap">
-      <span class="stat-btn" id="days-stat-btn">📅 累计 <strong id="days-count">166</strong> 天 <span class="arrow-down">▾</span></span>
+      <span class="stat-btn" id="days-stat-btn">📅 累计 <strong id="days-count">167</strong> 天 <span class="arrow-down">▾</span></span>
       <div class="dropdown" id="days-dropdown"></div>
     </span>
-    <span>📋 累计 <strong>358</strong> 个案例</span>
+    <span>📋 累计 <strong>360</strong> 个案例</span>
     <span class="stat-btn-wrap">
-      <span class="stat-btn" id="industry-stat-btn">🏭 覆盖 <strong id="industry-count">264</strong> 个行业</span>
+      <span class="stat-btn" id="industry-stat-btn">🏭 覆盖 <strong id="industry-count">266</strong> 个行业</span>
       <div class="dropdown" id="industry-dropdown"></div>
     </span>
   </div>
@@ -16207,6 +16207,96 @@
   </div>
 </div>
 <!-- END Day 166 -->
+
+<!-- 📅 2026-12-15 (Day 167) -->
+<div class="day-section" id="day-167">
+  <div class="day-header">
+    <div class="dot"></div>
+    <h2>Day 167</h2>
+    <span class="date-badge">2026.12.15</span>
+  </div>
+  <div class="cases-row">
+    <div class="case-card" onclick="this.classList.toggle('active')">
+      <div class="case-card-inner">
+        <div class="emoji">🏀</div>
+        <div class="case-title">「教练一天少回 100 多条消息，全队问到的答案还对得上」— 带三支梯队的中学校队教练，把赛程名单成绩收进一份唯一数据源，接进 Telegram 机器人</div>
+        <div class="case-subtitle">发车时间、主客场、季后赛日程、昨晚谁得几分，全队每天上百条消息反复问→一份核对过的唯一数据源 + 教练组共用的机器人，谁问谁查都是同一套口径</div>
+        <div class="tags">
+          <span class="tag industry">校园体育队</span>
+          <span class="tag role">中学篮球队教练</span>
+          <span class="tag">信息问答</span>
+          <span class="tag">唯一数据源</span>
+          <span class="tag">Telegram 机器人</span>
+        </div>
+        <div class="case-section">
+          <h4>💡 痛点</h4>
+          <p>一支中学篮球队，教练组五个人，带三支不同年龄段的梯队。每天队里在群里刷的消息基本就那几类：大巴几点从学校发车、这场是主场还是客场、季后赛哪天打、昨晚 John 到底得了多少分。问题都不难，难在「反复」——学生问、家长也问、队里不同年级的问的其实是同一件事，一天下来上百条消息，教练光回消息就占掉半天。</p>
+          <p>更麻烦的是口径。赛程临时改了一次，有人手里是旧版，有人记错了发车时间，教练得一遍遍解释「以最新那条为准」。信息散在各个群聊、几张表格和几个人的脑子里，没有一个地方能拍着胸脯说「这就是现在唯一对的说法」。</p>
+        </div>
+        <div class="case-section">
+          <h4>🛠️ 解决方案</h4>
+          <p>做法是把球队所有的信息——赛程、名册、成绩、后勤（发车时间、集合地点这类）——先收进一份数据源，逐项核对过再算数，以后全队只认这一份。这一步是整件事的地基：不是再建一个群，而是把散落的信息集中成一份可信的底账。</p>
+          <p>然后接上 Telegram 机器人，把这支队伍的数据源交给它。教练组谁有问题直接在对话里问，「大巴几点发」「主场还是客场」「季后赛哪天打」「John 昨晚几分」，机器人直接给出答案，不用等谁有空翻记录，也不用担心谁手里的版本是旧的。</p>
+          <p>最后是维护，让这份数据源不过期：比赛当天自动把赛程和结果写回去，新赛季开打前再核对一遍名单和赛程，把人员变动、时间调整在源头上改对。</p>
+        </div>
+        <div class="case-detail">
+          <div class="case-detail-inner">
+            <h3>📋 详细操作步骤</h3>
+            <p><strong>Step 1：先把球队信息收成一份核对过的唯一数据源</strong><br><code>把校队三支梯队的赛程、名单、成绩和后勤信息收进一份数据源，逐项核对过再算数，以后只认这一份</code></p>
+            <p><strong>Step 2：接上 Telegram 机器人，教练组谁问谁查</strong><br><code>接上 Telegram 机器人：教练组问「大巴几点发、主场还是客场、季后赛哪天打、John 昨晚几分」，直接给出答案</code></p>
+            <p><strong>Step 3：当天结果回写，新赛季前重新核对一遍</strong><br><code>比赛当天自动把赛程和结果写回这份数据源，新赛季开打前先核对一遍名单和赛程</code></p>
+            <div class="case-section">
+              <h4>🎯 效果</h4>
+              <p>按教练自己的说法，一天少回 100 多条消息。真正省下来的不只是时间，而是「同一件事不用再解释第二遍」——全队从同一个出口拿信息，答案不再对不上，教练组五个人也不用再互相确认谁说的一致。</p>
+              <p>这套做法的关键前提是第一步的「核对过」：数据源本身要准，后面的答案才有意义。所以维护环节留了「当天结果回写」和「新赛季前复核」两个动作，让这份底账一直是现在时。</p>
+            </div>
+          </div>
+        </div>
+        <div class="click-hint"><span class="arrow">▼</span> 点击展开详细步骤</div>
+      </div>
+    </div>
+    <div class="case-card" onclick="this.classList.toggle('active')">
+      <div class="case-card-inner">
+        <div class="emoji">🚦</div>
+        <div class="case-title">「只说时间和车牌，剪片段、查路口、找部门全自动」— 每天通勤开车的车主，让 Hermes 从云盘记录仪视频里剪出违章那几十秒并提交举报</div>
+        <div class="case-subtitle">举报一次违章要翻几百段记录仪视频找那几十秒、再查街道和交叉口、找对口的市政部门，一趟半小时常常放弃→报个时间和车牌，Hermes 剪片段、用视频 GPS 反查地址、向对口部门提交</div>
+        <div class="tags">
+          <span class="tag industry">交通违法举证</span>
+          <span class="tag role">通勤车主</span>
+          <span class="tag">视频检索</span>
+          <span class="tag">GPS 反查</span>
+          <span class="tag">自动提交</span>
+        </div>
+        <div class="case-section">
+          <h4>💡 痛点</h4>
+          <p>通勤路上遇到违章，本来想举报，算了一下成本就放弃了：行车记录仪的视频按天按段存在云盘里，几百段里头找出违章「那几十秒」，全靠一段段拖进度条；找到之后还要查清当时在哪个街道、哪个交叉口，再找对口负责的市政部门，填表单提交。一趟下来半小时起步，很多时候找着找着就懒得报了。</p>
+          <p>可这些信息其实视频自己都带着——时间、GPS 坐标都在文件里，只是人没办法顺手把它挖出来对上一件事。</p>
+        </div>
+        <div class="case-section">
+          <h4>🛠️ 解决方案</h4>
+          <p>把同步到 OneDrive 的行车记录仪原始视频直接接进来。车主只需要报两样东西：时间和车牌。Hermes 就从对应的时段里把违章那几十秒剪出来，不用手动翻几百段。</p>
+          <p>接着用视频自带的 GPS 元数据，反查这段时间坐标落在哪条街、哪个交叉路口，连同时间戳一起写进一段举报说明。地址出来之后，按地址判断归哪个市政部门管，填好对应的举报表单提交。</p>
+          <p>最后一步是留痕：把受理编号和提交截图发回来给人确认，避免「以为报了其实没报上」。</p>
+        </div>
+        <div class="case-detail">
+          <div class="case-detail-inner">
+            <h3>📋 详细操作步骤</h3>
+            <p><strong>Step 1：接通云盘里的原始记录仪视频，按时间和车牌剪片段</strong><br><code>把同步到 OneDrive 的行车记录仪原始视频接进来：我报时间和车牌，你从对应时段剪出违章那几十秒</code></p>
+            <p><strong>Step 2：用视频自带 GPS 反查路口地址，写成举报说明</strong><br><code>视频里带 GPS 元数据，反查这段时间的街道地址和交叉路口，连同时间戳写进一段举报说明</code></p>
+            <p><strong>Step 3：按地址找对口部门，提交并回传受理结果</strong><br><code>按地址判断归哪个市政部门管，填好举报表单提交，把受理编号和截图发回给我确认</code></p>
+            <div class="case-section">
+              <h4>🎯 效果</h4>
+              <p>一次举报从翻半小时视频，变成报个时间和车牌就完事——剪片段、查地址、找对口部门全自动走完，最后拿回一个受理编号作为确认。</p>
+              <p>值得留意的是这套流程里「人」的环节被留在了两头：最开始由人认定「这段算违章、我要举报」，最后由人看受理截图确认。中间那些机械的翻找、查地址、填表，才是交给 Hermes 的部分。</p>
+            </div>
+          </div>
+        </div>
+        <div class="click-hint"><span class="arrow">▼</span> 点击展开详细步骤</div>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- END Day 167 -->
 <!-- DAILY_CASES_END -->
 </main>
 <footer>
