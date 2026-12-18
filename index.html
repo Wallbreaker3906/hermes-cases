@@ -266,12 +266,12 @@
   <p>每天 2–3 个真实场景 · 跨行业 · 跨职业 · 点击展开详细操作</p>
   <div class="stats">
     <span class="stat-btn-wrap">
-      <span class="stat-btn" id="days-stat-btn">📅 累计 <strong id="days-count">169</strong> 天 <span class="arrow-down">▾</span></span>
+      <span class="stat-btn" id="days-stat-btn">📅 累计 <strong id="days-count">170</strong> 天 <span class="arrow-down">▾</span></span>
       <div class="dropdown" id="days-dropdown"></div>
     </span>
-    <span>📋 累计 <strong>364</strong> 个案例</span>
+    <span>📋 累计 <strong>366</strong> 个案例</span>
     <span class="stat-btn-wrap">
-      <span class="stat-btn" id="industry-stat-btn">🏭 覆盖 <strong id="industry-count">270</strong> 个行业</span>
+      <span class="stat-btn" id="industry-stat-btn">🏭 覆盖 <strong id="industry-count">272</strong> 个行业</span>
       <div class="dropdown" id="industry-dropdown"></div>
     </span>
   </div>
@@ -16465,6 +16465,84 @@
   </div>
 </div>
 <!-- END Day 169 -->
+
+<!-- 📅 2026-12-18 (Day 170) -->
+<div class="day-section" id="day-170">
+  <div class="day-header">
+    <div class="dot"></div>
+    <h2>Day 170</h2>
+    <span class="date-badge">2026.12.18</span>
+  </div>
+  <div class="cases-row">
+    <div class="case-card" onclick="this.classList.toggle('active')">
+      <div class="case-card-inner">
+        <div class="emoji">🖨️</div>
+        <div class="case-title">「急单当场出模型」— 社区3D打印店店主编照片生成可打印三维模型</div>
+        <div class="case-subtitle">没人会建模、外发等两天 → Meshy 插件读照片按尺寸生成模型</div>
+        <div class="tags">
+          <span class="tag industry">3D打印打样</span>
+          <span class="tag role">店主</span>
+          <span class="tag">照片转模型</span>
+        </div>
+        <div class="case-section">
+          <h4>💡 痛点</h4>
+          <p>客户拿一张照片或一个坏掉的塑料件来配，店里没人会建模，外发建模要等一两天，急单常常留不住。</p>
+        </div>
+        <div class="case-section">
+          <h4>🛠️ 解决方案</h4>
+          <p>装官方 Meshy 插件，Hermes 用视觉读照片、按口述尺寸直接生成可打印的三维模型，先渲染预览确认再切片。</p>
+        </div>
+        <div class="case-detail">
+          <div class="case-detail-inner">
+            <h3>📋 详细操作步骤</h3>
+            <p><strong>Step 1：读出客户发来的照片</strong><br><code>读取“打样/1218”里客户发来的 8 张照片，认出每件要打样的是什么、有没有缺角或断裂，每张写一句说明和要补的尺寸</code></p>
+            <p><strong>Step 2：按尺寸生成模型并预览</strong><br><code>按我报的尺寸把这 8 件生成可打印的三维模型，单位毫米，先渲染一张预览图放我确认，尺寸拿不准的回问我</code></p>
+            <p><strong>Step 3：导出交付并存成技能</strong><br><code>确认后导出 STL 按客户分文件夹存好，附上用料克数和预计打印时长；把这套流程存成技能，下次照做</code></p>
+            <div class="case-section">
+              <h4>🎯 效果</h4>
+              <p>建模从外发等两天变成当场出模型，急单接得住、改尺寸只重跑一遍。（来源：Hermes 官方 Meshy 插件，照片转可打印模型）</p>
+            </div>
+          </div>
+        </div>
+        <div class="click-hint"><span class="arrow">▼</span> 点击展开详细步骤</div>
+      </div>
+    </div>
+    <div class="case-card" onclick="this.classList.toggle('active')">
+      <div class="case-card-inner">
+        <div class="emoji">🔊</div>
+        <div class="case-title">「几十条音效几分钟出初版」— 独立音效设计师用一句话描述批量生成音效</div>
+        <div class="case-subtitle">录一下午做不了几条 → ElevenLabs 插件按清单逐条生成并自动归类</div>
+        <div class="tags">
+          <span class="tag industry">游戏音效制作</span>
+          <span class="tag role">独立音效设计师</span>
+          <span class="tag">批量生成音效</span>
+        </div>
+        <div class="case-section">
+          <h4>💡 痛点</h4>
+          <p>一个小项目要几十条音效——脚步、UI 点击、开箱、爆炸，买的素材包不贴合，自己录一下午也做不了几条。</p>
+        </div>
+        <div class="case-section">
+          <h4>🛠️ 解决方案</h4>
+          <p>装官方 ElevenLabs 音效插件，把需求清单逐条交给 Hermes 用一句话描述生成音效，自动命名归类并统一响度。</p>
+        </div>
+        <div class="case-detail">
+          <div class="case-detail-inner">
+            <h3>📋 详细操作步骤</h3>
+            <p><strong>Step 1：按清单批量生成</strong><br><code>按“音效清单.xlsx”里 40 条描述逐条生成音效，每条 1-2 秒，风格按项目备注（像素风或写实），导出 wav</code></p>
+            <p><strong>Step 2：分类命名与响度统一</strong><br><code>按 UI、脚步、武器、环境四类分文件夹命名，响度统一到 -16 LUFS，生成一张清单对照表</code></p>
+            <p><strong>Step 3：参数固化成技能</strong><br><code>把这次的参数和命名规则存成技能，新项目只换清单和风格两个字就能跑</code></p>
+            <div class="case-section">
+              <h4>🎯 效果</h4>
+              <p>几十条音效从一下午缩到几分钟出初版，设计师只留试听和精修。（来源：Hermes 官方 ElevenLabs SFX 插件）</p>
+            </div>
+          </div>
+        </div>
+        <div class="click-hint"><span class="arrow">▼</span> 点击展开详细步骤</div>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- END Day 170 -->
 <!-- DAILY_CASES_END -->
 </main>
 <footer>
