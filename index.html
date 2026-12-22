@@ -266,10 +266,10 @@
   <p>每天 2–3 个真实场景 · 跨行业 · 跨职业 · 点击展开详细操作</p>
   <div class="stats">
     <span class="stat-btn-wrap">
-      <span class="stat-btn" id="days-stat-btn">📅 累计 <strong id="days-count">173</strong> 天 <span class="arrow-down">▾</span></span>
+      <span class="stat-btn" id="days-stat-btn">📅 累计 <strong id="days-count">174</strong> 天 <span class="arrow-down">▾</span></span>
       <div class="dropdown" id="days-dropdown"></div>
     </span>
-    <span>📋 累计 <strong>372</strong> 个案例</span>
+    <span>📋 累计 <strong>374</strong> 个案例</span>
     <span class="stat-btn-wrap">
       <span class="stat-btn" id="industry-stat-btn">🏭 覆盖 <strong id="industry-count">275</strong> 个行业</span>
       <div class="dropdown" id="industry-dropdown"></div>
@@ -16779,6 +16779,86 @@
   </div>
 </div>
 <!-- END Day 173 -->
+
+<!-- 📅 2026-12-22 (Day 174) -->
+<div class="day-section" id="day-174">
+  <div class="day-header">
+    <div class="dot"></div>
+    <h2>Day 174</h2>
+    <span class="date-badge">2026.12.22</span>
+  </div>
+  <div class="cases-row">
+    <div class="case-card" onclick="this.classList.toggle('active')">
+      <div class="case-card-inner">
+        <div class="emoji">🍄</div>
+        <div class="case-title">「夜里不用爬起来看棚」— 种植爱好者用 Hermes 全天候守着菇棚</div>
+        <div class="case-subtitle">人不可能半小时看一次温湿度 → Hermes 按阶段比阈值自动开关设备，10 分钟后回读确认</div>
+        <div class="tags">
+          <span class="tag industry">食用菌种植</span>
+          <span class="tag role">种植爱好者</span>
+          <span class="tag">传感器自动化</span>
+          <span class="tag">定时任务</span>
+        </div>
+        <div class="case-section">
+          <h4>💡 痛点</h4>
+          <p>菌丝、原基、出菇每个阶段的温湿度和 CO₂ 阈值都不一样，人不可能半小时看一次；夜里湿度一旦掉下去，一整批菇就废了。</p>
+        </div>
+        <div class="case-section">
+          <h4>🛠️ 解决方案</h4>
+          <p>在树莓派上给 Hermes 装一个菇棚技能：每 30 分钟读一次传感器，按品种和所处阶段比对阈值，自动开关风扇和加湿器，10 分钟后再回读一遍确认有没有生效。</p>
+        </div>
+        <div class="case-detail">
+          <div class="case-detail-inner">
+            <h3>📋 详细操作步骤</h3>
+            <p><strong>Step 1：把传感器和设备接进来</strong><br><code>把树莓派上的温湿度、CO₂ 传感器和风扇、加湿器继电器接进来，先跑通「我问一句，你报出现在棚里温湿度和 CO₂」</code></p>
+            <p><strong>Step 2：写成定时任务</strong><br><code>按猴头菇各阶段的阈值写一份配置，挂成每 30 分钟一次：读数据、比阈值、开关设备，10 分钟后回读一遍确认生效，没改善就记一条警告</code></p>
+            <p><strong>Step 3：出报告 + 沉淀经验</strong><br><code>每轮出一份带摄像头照片的状态报告推我，出菇结束后把这茬的踩坑记进知识库，下一茬照着改</code></p>
+            <div class="case-section">
+              <h4>🎯 效果</h4>
+              <p>已经跑完两茬完整的猴头菇周期（从定植到采收），21 条踩坑经验都沉进了文档，夜里不用定闹钟爬起来看棚。</p>
+            </div>
+          </div>
+        </div>
+        <div class="click-hint"><span class="arrow">▼</span> 点击展开详细步骤</div>
+      </div>
+    </div>
+    <div class="case-card" onclick="this.classList.toggle('active')">
+      <div class="case-card-inner">
+        <div class="emoji">🧩</div>
+        <div class="case-title">「三方口径终于不打架」— 家长用 Hermes 统一学校、辅导和家里的记录</div>
+        <div class="case-subtitle">三套说法全靠脑子记 → Hermes 统一入库、找反复卡住的环节、反过来调辅导计划</div>
+        <div class="tags">
+          <span class="tag industry">特殊教育支持</span>
+          <span class="tag role">家长</span>
+          <span class="tag">知识库</span>
+          <span class="tag">复盘分析</span>
+        </div>
+        <div class="case-section">
+          <h4>💡 痛点</h4>
+          <p>学校教的、辅导老师练的、家里补的各自一套，辅导记录全靠家长脑子记，孩子究竟卡在哪一环，没人看得出规律。</p>
+        </div>
+        <div class="case-section">
+          <h4>🛠️ 解决方案</h4>
+          <p>Hermes 把学校进度和辅导记录统一收进知识库，每次辅导后记笔记、找出反复卡住的点，再反过来调整辅导计划，并和学校对齐。</p>
+        </div>
+        <div class="case-detail">
+          <div class="case-detail-inner">
+            <h3>📋 详细操作步骤</h3>
+            <p><strong>Step 1：先把三方信息汇总</strong><br><code>把孩子学校的要求、辅导老师的方案和我平时在家观察的情况都整理进一个知识库，先跑通「我问一句，你能说出他现在卡在哪一项」</code></p>
+            <p><strong>Step 2：每次辅导后记账</strong><br><code>每次辅导结束我把要点发你，你记下来并对比前几次：哪类题目总是错、哪个方法对他有效、下次该从哪里接上</code></p>
+            <p><strong>Step 3：每月一页小结</strong><br><code>每月给我一页小结：这一个月的变化、辅导计划要改哪几处、学校那边需要配合什么；要发给老师的说法先给我过目</code></p>
+            <div class="case-section">
+              <h4>🎯 效果</h4>
+              <p>学校、辅导老师、家庭三方的说法不再打架，家长能看出规律来调整辅导方案，也不用每次跟老师和学校重复讲一遍孩子的情况。</p>
+            </div>
+          </div>
+        </div>
+        <div class="click-hint"><span class="arrow">▼</span> 点击展开详细步骤</div>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- END Day 174 -->
 <!-- DAILY_CASES_END -->
 </main>
 <footer>
