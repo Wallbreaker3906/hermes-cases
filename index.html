@@ -266,12 +266,12 @@
   <p>每天 2–3 个真实场景 · 跨行业 · 跨职业 · 点击展开详细操作</p>
   <div class="stats">
     <span class="stat-btn-wrap">
-      <span class="stat-btn" id="days-stat-btn">📅 累计 <strong id="days-count">174</strong> 天 <span class="arrow-down">▾</span></span>
+      <span class="stat-btn" id="days-stat-btn">📅 累计 <strong id="days-count">175</strong> 天 <span class="arrow-down">▾</span></span>
       <div class="dropdown" id="days-dropdown"></div>
     </span>
-    <span>📋 累计 <strong>374</strong> 个案例</span>
+    <span>📋 累计 <strong>376</strong> 个案例</span>
     <span class="stat-btn-wrap">
-      <span class="stat-btn" id="industry-stat-btn">🏭 覆盖 <strong id="industry-count">275</strong> 个行业</span>
+      <span class="stat-btn" id="industry-stat-btn">🏭 覆盖 <strong id="industry-count">277</strong> 个行业</span>
       <div class="dropdown" id="industry-dropdown"></div>
     </span>
   </div>
@@ -16859,6 +16859,86 @@
   </div>
 </div>
 <!-- END Day 174 -->
+
+<!-- 📅 2026-12-23 (Day 175) -->
+<div class="day-section" id="day-175">
+  <div class="day-header">
+    <div class="dot"></div>
+    <h2>Day 175</h2>
+    <span class="date-badge">2026.12.23</span>
+  </div>
+  <div class="cases-row">
+    <div class="case-card" onclick="this.classList.toggle('active')">
+      <div class="case-card-inner">
+        <div class="emoji">🎛️</div>
+        <div class="case-title">「现场改效果不用翻几百个节点」— 新媒体艺术家用 Hermes 直接建 TouchDesigner 网络</div>
+        <div class="case-subtitle">投影映射、粒子、MIDI 控台要逐个接线试参数 → Hermes 按一句话建节点网络、改参数、接控台</div>
+        <div class="tags">
+          <span class="tag industry">舞台视觉与互动装置</span>
+          <span class="tag role">新媒体艺术家</span>
+          <span class="tag">节点编程</span>
+          <span class="tag">现场演出</span>
+        </div>
+        <div class="case-section">
+          <h4>💡 痛点</h4>
+          <p>投影映射、粒子和 MIDI 控台要在几百个节点里逐个接线、逐个试参数，现场想改一版效果常常来不及。</p>
+        </div>
+        <div class="case-section">
+          <h4>🛠️ 解决方案</h4>
+          <p>给 Hermes 装上 touchdesigner-mcp 技能（含动画、MIDI/OSC、粒子、投影映射、3D 场景、外部数据等参考），用自然语言直接建节点网络、改参数、接控台，还能把整套结构存成技能留给下一场复用。</p>
+        </div>
+        <div class="case-detail">
+          <div class="case-detail-inner">
+            <h3>📋 详细操作步骤</h3>
+            <p><strong>Step 1：先把工程读得懂</strong><br><code>装上 touchdesigner-mcp 技能，先跑通「我问一句，你报出当前工程里有哪些节点、各自参数是多少」</code></p>
+            <p><strong>Step 2：用嘴搭网络</strong><br><code>按我说的效果建网络：三块投影用 cornerPin 拼成一整面、粒子随音轨起伏、MIDI 推子控制亮度和速度，关键参数都留成可调变量</code></p>
+            <p><strong>Step 3：沉淀成套，换场只改参数</strong><br><code>把这套节点结构和控台映射存成技能，下一场换主题只改参数，不改网络</code></p>
+            <div class="case-section">
+              <h4>🎯 效果</h4>
+              <p>接线和调参改用嘴说，现场改效果不必在几百个节点里翻找，一套网络能反复换主题复用。（来源：NousResearch/hermes-agent PR #16768 扩展 touchdesigner-mcp 技能）</p>
+            </div>
+          </div>
+        </div>
+        <div class="click-hint"><span class="arrow">▼</span> 点击展开详细步骤</div>
+      </div>
+    </div>
+    <div class="case-card" onclick="this.classList.toggle('active')">
+      <div class="case-card-inner">
+        <div class="emoji">🧪</div>
+        <div class="case-title">「发出去之前先问一批假买家」— B2B 文案顾问用 Hermes 造模拟读者试稿</div>
+        <div class="case-subtitle">文案上线才知道读没读懂、访谈慢又贵 → Hermes 按调研造模拟买家读稿，跨模型交叉验证</div>
+        <div class="tags">
+          <span class="tag industry">B2B SaaS 品牌文案</span>
+          <span class="tag role">信息策略顾问</span>
+          <span class="tag">用户调研</span>
+          <span class="tag">文案测试</span>
+        </div>
+        <div class="case-section">
+          <h4>💡 痛点</h4>
+          <p>一版文案发出去才知道买家读懂没有，真人访谈排期慢、成本高，改稿只能凭经验。</p>
+        </div>
+        <div class="case-section">
+          <h4>🛠️ 解决方案</h4>
+          <p>Hermes 用 Expected Parrot 按真实调研造一批模拟买家，去掉品牌名给它们看首页或冷启动邮件，问它先看懂什么、会点哪个按钮；跨几个模型各跑一遍，再让第二个 agent 复核，只把反复出现的误解列出来。</p>
+        </div>
+        <div class="case-detail">
+          <div class="case-detail-inner">
+            <h3>📋 详细操作步骤</h3>
+            <p><strong>Step 1：造模拟买家</strong><br><code>把目标买家的画像和真实访谈摘要整理成底稿，按它造一批模拟买家，职业和痛点都照调研里来</code></p>
+            <p><strong>Step 2：去掉品牌名试读</strong><br><code>把那版首页文案去掉品牌名给这批买家看，逐个问「你第一眼以为我们卖什么」「你会点哪个按钮」，跨几个模型跑一遍，同一结论才算数</code></p>
+            <p><strong>Step 3：复核 + 沉淀口吻规则</strong><br><code>让第二个 agent 复核这份报告，只把反复出现的误解列给我；我改稿的地方记下来，下次写文案照这些规则来</code></p>
+            <div class="case-section">
+              <h4>🎯 效果</h4>
+              <p>改稿先跑一轮模拟买家，哪句话被读歪当场暴露，真人访谈留给真正要验证的假设；顾问改过的每处差异都攒成固定口吻规则。（来源：Hermes 官方 User Stories 收录，@SilvestriChris 2026-12-01）</p>
+            </div>
+          </div>
+        </div>
+        <div class="click-hint"><span class="arrow">▼</span> 点击展开详细步骤</div>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- END Day 175 -->
 <!-- DAILY_CASES_END -->
 </main>
 <footer>
