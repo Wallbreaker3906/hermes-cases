@@ -266,12 +266,12 @@
   <p>每天 2–3 个真实场景 · 跨行业 · 跨职业 · 点击展开详细操作</p>
   <div class="stats">
     <span class="stat-btn-wrap">
-      <span class="stat-btn" id="days-stat-btn">📅 累计 <strong id="days-count">179</strong> 天 <span class="arrow-down">▾</span></span>
+      <span class="stat-btn" id="days-stat-btn">📅 累计 <strong id="days-count">180</strong> 天 <span class="arrow-down">▾</span></span>
       <div class="dropdown" id="days-dropdown"></div>
     </span>
-    <span>📋 累计 <strong>384</strong> 个案例</span>
+    <span>📋 累计 <strong>386</strong> 个案例</span>
     <span class="stat-btn-wrap">
-      <span class="stat-btn" id="industry-stat-btn">🏭 覆盖 <strong id="industry-count">285</strong> 个行业</span>
+      <span class="stat-btn" id="industry-stat-btn">🏭 覆盖 <strong id="industry-count">286</strong> 个行业</span>
       <div class="dropdown" id="industry-dropdown"></div>
     </span>
   </div>
@@ -17257,6 +17257,84 @@
   </div>
 </div>
 <!-- END Day 179 -->
+
+<!-- 📅 2026-12-28 (Day 180) -->
+<div class="day-section" id="day-180">
+  <div class="day-header">
+    <div class="dot"></div>
+    <h2>Day 180</h2>
+    <span class="date-badge">2026.12.28</span>
+  </div>
+  <div class="cases-row">
+    <div class="case-card" onclick="this.classList.toggle('active')">
+      <div class="case-card-inner">
+        <div class="emoji">🍄</div>
+        <div class="case-title">「半小时一轮看棚」— 蘑菇种植棚主用AI按菌种阶段控制风机加湿器</div>
+        <div class="case-subtitle">半夜起来开关设备、湿度一过饱和整批报废→每30分钟读传感器自动控风控湿+回读确认</div>
+        <div class="tags">
+          <span class="tag industry">食用菌种植</span>
+          <span class="tag role">小棚棚主</span>
+          <span class="tag">传感器控设备</span>
+        </div>
+        <div class="case-section">
+          <h4>💡 痛点</h4>
+          <p>温度、湿度、CO₂ 得按菌种和生长阶段分别调，半夜也要起来开关风机和加湿器；湿度一过饱和，整批菇就废了。</p>
+        </div>
+        <div class="case-section">
+          <h4>🛠️ 解决方案</h4>
+          <p>Hermes 每 30 分钟读一轮棚里的传感器，按菌种阈值判断当前阶段，自己控制风机和加湿器，动作后再回读确认，还带过饱和保护和人工接管开关。</p>
+        </div>
+        <div class="case-detail">
+          <div class="case-detail-inner">
+            <h3>📋 详细操作步骤</h3>
+            <p><strong>Step 1：读传感器判断生长阶段</strong><br><code>每 30 分钟读一次棚里的温度、湿度、CO₂ 数据，按我给的菌种和阶段阈值判断现在长到哪一步，拿不准的问我</code></p>
+            <p><strong>Step 2：控设备并回读确认</strong><br><code>照当前阶段的阈值开关风机和加湿器，动完等 10 分钟再读一次确认起没起作用；湿度快到上限就别再加</code></p>
+            <p><strong>Step 3：留记录、先跑草稿模式</strong><br><code>每次动作记一笔，出一份带摄像头照片的报告发我 Telegram；先开草稿模式跑一轮给我看，确认没问题再真控设备</code></p>
+            <div class="case-section">
+              <h4>🎯 效果</h4>
+              <p>从"半夜爬起来看棚子"变成 30 分钟一轮自动判断，整套流程实跑两个完整猴头菇生长周期（发菌到采收），过饱和这类只有真跑才会暴露的问题也被安全护栏挡住。（来源：GitHub setasoma/mycodo-hermes-skill，Hermes 官方 User Stories 收录）</p>
+            </div>
+          </div>
+        </div>
+        <div class="click-hint"><span class="arrow">▼</span> 点击展开详细步骤</div>
+      </div>
+    </div>
+    <div class="case-card" onclick="this.classList.toggle('active')">
+      <div class="case-card-inner">
+        <div class="emoji">⚙️</div>
+        <div class="case-title">「拍照报尺寸就出图」— CNC 车间师傅用AI接 FreeCAD 出参数化图纸与三维模型</div>
+        <div class="case-subtitle">改一个孔位就要等设计排期→照片+口述尺寸当场出二维图和模型</div>
+        <div class="tags">
+          <span class="tag industry">精密机械加工</span>
+          <span class="tag role">机加工师傅</span>
+          <span class="tag">CAD 出图</span>
+        </div>
+        <div class="case-section">
+          <h4>💡 痛点</h4>
+          <p>客户改一个孔位或台阶，就得重画二维图和三维模型，车间里没人会建模，一改件就要等设计排期。</p>
+        </div>
+        <div class="case-section">
+          <h4>🛠️ 解决方案</h4>
+          <p>Hermes 接上 FreeCAD，拍几张照片、口头报几个关键尺寸，直接出参数化图纸和三维模型。</p>
+        </div>
+        <div class="case-detail">
+          <div class="case-detail-inner">
+            <h3>📋 详细操作步骤</h3>
+            <p><strong>Step 1：读照片和口述尺寸</strong><br><code>把这个零件的照片和我口述的几处关键尺寸读进去，先认出形状、孔径和台阶，认不准的地方列出来问我</code></p>
+            <p><strong>Step 2：建模型出二维图</strong><br><code>用 FreeCAD 建参数化模型并出二维图，图上的数只能用我报过的值，缺的标成待确认，别自己估</code></p>
+            <p><strong>Step 3：存成技能、留版本记录</strong><br><code>把这套做法存成技能：下次换件我只拍照报尺寸就直接出图；每次改过的尺寸留一版记录，方便回头比对</code></p>
+            <div class="case-section">
+              <h4>🎯 效果</h4>
+              <p>拍照片加口述关键尺寸，图纸和模型当场出来，车间不用再等设计；原作者是开瑞士型多轴 CNC 的机加工师傅，称这是"车间里的游戏规则改变者"。（来源：X @Gsabin86，2026-07-17，Hermes 官方 User Stories 收录）</p>
+            </div>
+          </div>
+        </div>
+        <div class="click-hint"><span class="arrow">▼</span> 点击展开详细步骤</div>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- END Day 180 -->
 <!-- DAILY_CASES_END -->
 </main>
 <footer>
